@@ -1,0 +1,47 @@
+[
+  {
+    "voice": "La memoria RAM es uno de los sectores más volátiles de la industria de los chips. Este ciclo extremo se debe a que solo unos gigantes controlan casi el 90% del suministro mundial.",
+    "on_screen": "Cíclico",
+    "visual": {
+      "type": "stat",
+      "big": "90%",
+      "small": "Control global",
+      "emoji": "🔄",
+      "query": "chip market volatility"
+    },
+    "chapter": "Ciclicidad del mercado de la memoria"
+  },
+  {
+    "voice": "Profesor Willy Shih de Harvard Business School apunta que las burbujas de memoria siempre han estallado cuando la nueva oferta llega.",
+    "on_screen": "Shih",
+    "visual": {
+      "type": "statement",
+      "big": "Profesor",
+      "small": "Harvard Business School",
+      "emoji": "🎓",
+      "query": "memory market cycles"
+    }
+  },
+  {
+    "voice": "Esta nueva oferta es esperada para finales de 2027 o principios de 2028, lo que podría estabilizar los precios de la RAM.",
+    "on_screen": "Estabilización",
+    "visual": {
+      "type": "statement",
+      "big": "2027-2028",
+      "small": "Nueva oferta",
+      "emoji": "💰",
+      "query": "memory prices"
+    }
+  },
+  {
+    "voice": "El historial de memoria muestra ciclos violentos, con gigantes como Samsung y Micron que se benefician enormemente de estas predicciones.",
+    "on_screen": "Beneficios",
+    "visual": {
+      "type": "stat",
+      "big": "Violentos",
+      "small": "Ciclos",
+      "emoji": "💸",
+      "query": "memory industry giants"
+    }
+  }
+]

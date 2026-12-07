@@ -1,0 +1,23 @@
+# Pronunciation lexicon: written = "how to say it". Whole words. ALL-CAPS keys are case-sensitive,
+# the rest are case-insensitive. Add your own lines; channel-specific names go in channel.toml [voice.lexicon].
+# Test a sentence:  python -m yan say -c tech-en "texto de prueba"
+[words]
+
+"CPU" = "C P U"
+"GPU" = "G P U"
+"AI" = "A I"
+"USB" = "U S B"
+"API" = "A P I"
+"AMD" = "A M D"
+"IBM" = "I B M"
+"US" = "U S"
+"EU" = "E U"
+"UK" = "U K"
+"DRAM" = "dee ram"
+"NVMe" = "N V M E"
+"OLED" = "oh led"
+"Xiaomi" = "shao-mee"
+"Huawei" = "hwah-way"
+"TSMC" = "T S M C"
+"SK Hynix" = "S K high-nix"
+"Wi-Fi" = "why fye"

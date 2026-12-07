@@ -1,0 +1,38 @@
+[
+  {
+    "voice": "Micron Technologies ha firmado acuerdos que garantizan una gran parte de su futuro ingreso. Estos contratos a largo plazo, conocidos como 'take-or-pay', aseguran que Micron reciba pagos de sus clientes, incluso en momentos de bajo demanda.",
+    "on_screen": "Micron",
+    "chapter": "Micron y sus acuerdos",
+    "visual": {
+      "type": "stat",
+      "big": "26",
+      "small": "contratos a largo plazo",
+      "emoji": "📜",
+      "query": "Micron agreements"
+    }
+  },
+  {
+    "voice": "Estos acuerdos cubren más del 35% de la facturación de Micron hasta el año 2030, respaldados por compromisos de clientes por un valor de $32 mil millones.",
+    "on_screen": "35% garantizado",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "35%",
+      "small": "de ingresos",
+      "emoji": "💰",
+      "query": "Micron revenue"
+    }
+  },
+  {
+    "voice": "La compañía ha experimentado un crecimiento récord en su facturación, llegando a los $54.23 mil millones en el cuarto trimestre de su año fiscal, con una margen bruto del 86.8%. Esto refleja el alto nivel de demanda para la memoria RAM.",
+    "on_screen": "Ganancias récord",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "$54.23B",
+      "small": "ingresos",
+      "emoji": "📊",
+      "query": "Micron profits"
+    }
+  }
+]

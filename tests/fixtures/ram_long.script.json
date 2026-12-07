@@ -1,0 +1,39 @@
+{
+ "hooks": [
+  "¿Por qué tu próxima RAM te va a costar mucho más, si casi nadie fabrica menos?",
+  "Los fabricantes de memoria ingresan un 369% más que hace un año, y esa factura la pagas tú.",
+  "Se venden solo un 4% más de chips, pero se ingresa casi cinco veces más. ¿Cómo es posible?"
+ ],
+ "beats": [
+  {"chapter": "El dato", "voice": "Según Counterpoint, los ingresos mundiales por memoria DRAM subieron un 369% en el tercer trimestre de 2026.",
+   "on_screen": "Ingresos de la DRAM", "visual": {"type": "stat", "big": "+369%", "small": "en un año · T3 2026", "query": "memory chips"}},
+  {"voice": "Pero los envíos solo crecieron un 4%. No se fabrica mucho más: se cobra mucho más caro.",
+   "on_screen": "Mismos chips, más caros", "visual": {"type": "compare", "big": "+4%", "small": "chips enviados", "query": "semiconductor"}},
+  {"chapter": "Quién compra", "voice": "Los centros de datos de inteligencia artificial compran toda la memoria que pueden, y pagan más que tú.",
+   "on_screen": "Quién compra la memoria", "visual": {"type": "statement", "big": "IA", "small": "los centros de datos pujan más alto", "query": "data center"}},
+  {"voice": "Y los agentes de IA usan más procesadores: antes había una CPU por cada cuatro GPU, ahora una por cada dos.",
+   "on_screen": "Más CPU, más RAM", "visual": {"type": "compare", "big": "4:1 → 2:1", "small": "GPU por cada CPU en la nube", "query": "server rack"}},
+  {"chapter": "Adiós a Crucial", "voice": "Micron incluso dejó de vender su marca Crucial al público en febrero de 2026.",
+   "on_screen": "Adiós a Crucial", "visual": {"type": "statement", "big": "Crucial", "small": "fuera de la tienda desde 2026", "query": "ram module"}},
+  {"voice": "Era una de las marcas más baratas para ampliar un ordenador, y su hueco no lo llena nadie de inmediato.",
+   "on_screen": "Menos oferta", "visual": {"type": "statement", "big": "Menos", "small": "oferta en tienda", "query": "computer store"}},
+  {"chapter": "Cuándo baja", "voice": "Y no esperes alivio pronto: las grandes fábricas nuevas no producirán hasta 2028.",
+   "on_screen": "¿Cuándo baja?", "visual": {"type": "stat", "big": "2028", "small": "nuevas fábricas", "query": "factory construction"}},
+  {"voice": "Hasta entonces, si necesitas memoria, compra solo la que vayas a usar y compara precios antes de ampliar.",
+   "on_screen": "Qué hacer", "visual": {"type": "list", "big": "Compara", "small": "compra solo lo que uses", "query": "shopping laptop"}}
+ ],
+ "cta": "¿Ampliarías ahora o esperarías? Te leo en comentarios.",
+ "loop_line": "",
+ "titles": ["Por qué la RAM está tan cara en 2026", "RAM +369%: quién la compra", "La IA se come la RAM"],
+ "thumbnail_text": "RAM +369%",
+ "description": "Por qué la memoria está tan cara: datos de Counterpoint Research para el tercer trimestre de 2026.",
+ "tags": ["precio RAM", "DRAM 2026", "memoria IA"],
+ "hashtags": ["#RAM", "#tecnologia", "#IA"],
+ "claims": [
+  {"text": "ingresos DRAM +369% en el tercer trimestre de 2026", "source_url": "https://www.theregister.com/a/5307846"},
+  {"text": "envíos +4%", "source_url": "https://www.theregister.com/a/5307846"},
+  {"text": "GPU por CPU de 4 a 1 a 2 a 1", "source_url": "https://tech.ifeng.com/c/8xnwWruk8jj"},
+  {"text": "Crucial deja el consumo en febrero de 2026", "source_url": "https://betanews.com/article/crucial-brand-to-disappear-as-micron-shifts-focus-to-ai-data-center-memory"},
+  {"text": "nuevas fábricas hasta 2028", "source_url": "https://www.techjuice.pk/?p=261426"}
+ ]
+}

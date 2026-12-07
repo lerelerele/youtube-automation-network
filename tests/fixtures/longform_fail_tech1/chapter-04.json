@@ -1,0 +1,47 @@
+[
+  {
+    "voice": "A pesar de la creciente oferta de HBM3E, la memoria NAND no muestra signos de reducir sus precios en el corto plazo.",
+    "on_screen": "NAND constante",
+    "visual": {
+      "type": "statement",
+      "big": "NAND",
+      "small": "precios estables",
+      "emoji": "💰",
+      "query": "NAND prices"
+    },
+    "chapter": "Impacto en el precio de la NAND"
+  },
+  {
+    "voice": "Según las últimas tendencias, el costo del 128Gb MLC ha permanecido constante en los últimos 21 meses, marcando una pausa en su creciente costo.",
+    "on_screen": "128Gb MLC",
+    "visual": {
+      "type": "stat",
+      "big": "21 meses",
+      "small": "precio constante",
+      "emoji": "📈",
+      "query": "MLC prices"
+    }
+  },
+  {
+    "voice": "No obstante, la situación cambia a largo plazo debido a la disminución de los pedidos de SSD por parte de los gigantes de la nube china, lo que anticipa una eventual caída en los precios de la memoria NAND.",
+    "on_screen": "pedidos reducidos",
+    "visual": {
+      "type": "statement",
+      "big": "China",
+      "small": "reducción pedidos",
+      "emoji": "📉",
+      "query": "Chinese cloud"
+    }
+  },
+  {
+    "voice": "Estos cambios en la demanda podrían resultar en precios más accesibles para los consumidores en el futuro, ofreciendo una perspectiva alentadora para el mercado de la memoria NAND.",
+    "on_screen": "perspectiva positiva",
+    "visual": {
+      "type": "statement",
+      "big": "consumidores",
+      "small": "precios bajos",
+      "emoji": "✨",
+      "query": "consumer prices"
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "voice": "La fabricación de chips impacta directamente la disponibilidad de memoria RAM. Los agencia workloads, que son demandantes en recursos, confían más en servidores con DDR5 estándar que en GPUs con HBM. Esto intensifica la competencia entre fabricantes de PC y teléfonos con gigantes de la nube por capacidad de fabricación.",
+    "on_screen": "Impacto en la fabricación",
+    "chapter": "Impacto en la fabricación de chips",
+    "visual": {
+      "type": "statement",
+      "big": "Impacto",
+      "small": "Fabricación de chips",
+      "emoji": "💡",
+      "query": "fabricación competencia"
+    }
+  },
+  {
+    "voice": "Los precios de la memoria RAM no solo están altos por esta competencia. Los acuerdos a largo plazo (LTAs) mantienen los precios elevados y la oferta ajustada hasta que los nuevos centros de producción no comiencen en 2028.",
+    "on_screen": "Precios elevados",
+    "visual": {
+      "type": "stat",
+      "big": "2028",
+      "small": "Inversión nueva",
+      "emoji": "📆",
+      "query": "precios ltas"
+    }
+  },
+  {
+    "voice": "La industria de la memoria RAM enfrenta un escenario de escasez prolongada. Esto significa que la presión en los precios no se relajará en el corto plazo, y la competencia por la capacidad de fabricación será cada vez más intensa.",
+    "on_screen": "Escasez prolongada",
+    "visual": {
+      "type": "statement",
+      "big": "Escasez",
+      "small": "Larga duración",
+      "emoji": "📉",
+      "query": "escasez competencia"
+    }
+  }
+]

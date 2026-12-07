@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-automation-network"
+version = "0.1.0"
+description = "Fábrica local de vídeos para YouTube (YAN)."
+readme = "README.md"
+requires-python = ">=3.12"
+# Dependencias del venv principal (.venv, Python 3.12). Versiones mínimas
+# alineadas con requirements.txt; el pin exacto está en requirements/main.lock.txt.
+# Los motores TTS con GPU (chatterbox, Qwen3-TTS) y el entrenamiento de la voz
+# del dueño viven en otros venv; ver requirements/*.lock.txt.
+dependencies = [
+    "numpy>=1.26",
+    "Pillow>=10.0",
+    "fonttools>=4.50",
+    "num2words>=0.5.13",
+    "espeakng-loader>=0.2",
+    "kokoro-onnx>=0.4",
+    "soundfile>=0.12",
+    "yt-dlp>=2025.1.1",
+    "google-api-python-client>=2.130",
+    "google-auth-oauthlib>=1.2",
+    "pytest>=8",
+]
+
+[project.optional-dependencies]
+# Alineación opcional de subtítulos (yan/production/subtitles.py); no está en .venv
+subtitles = ["faster-whisper"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["yan*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: full render (about 1 min)",
+]
+addopts = "-q"

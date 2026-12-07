@@ -1,0 +1,228 @@
+{
+ "opp": {
+  "id": 1,
+  "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+  "angle": "No se fabrica mucho más: los envíos de DRAM crecen ~4% pero los ingresos un 369%. La IA puja más alto que el consumidor.",
+  "fingerprint": "660b2db3973e07a4"
+ },
+ "signals": [
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "Counterpoint: DRAM super cycle nears $200B (Q3 2026 Global Memory Tracker)",
+   "url": "https://counterpointresearch.com/cn/insights/dram-super-cycle-nears-dollar-200b",
+   "published_at": "2026-11-05",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "counterpointresearch.com",
+   "extra": {
+    "claims": [
+     "Ingresos DRAM T3 2026 casi 5 veces los de hace un año",
+     "ASP 1,9 $/Gb",
+     "Samsung 38% de cuota",
+     "2026 年第三季度 DRAM“超级周期”逼近 2000 亿美元：三星以 38% 的市场份额位居榜首，SK 海力士实现增长",
+     "三星在 2026 年第三季度以 38% 的 DRAM 市场份额保持领先；SK 海力士营收环比增长超过 40%，进一步缩小了与三星的差距。",
+     "根据 Counterpoint Research 最新发布的 2026 年第三季度全球存储市场追踪报告，三星以 38% 的市场份额位居 DRAM 市场首位。",
+     "SK 海力士环比增长表现更为强劲，营收环比增长超过 40%，帮助其挽回了今年早些时候流失的部分市场份额。",
+     "随着竞争对手自第四季度起陆续出货售价更高的 HBM4 产品，长鑫存储的市场份额可能将持续承压。",
+     "本季度 DRAM 位元出货量仅增长约 4%，但市场营收已接近 2000 亿美元，约为去年同期的 5 倍。",
+     "尽管价格涨幅较今年上半年的快速上涨有所放缓，但 DRAM 平均销售价格仍达到每Gb 1.9 美元，进一步推高整体 DRAM 营收。",
+     "SK 海力士此前在 HBM3E 市场占据主导地位，但其增长势头已有所放缓；而三星的 HBM4 产品则获得了客户的广泛认可。",
+     "长期协议（LTA）对价格形成支撑，而主要新增晶圆厂在 2028 年前不会投产，供应将持续偏紧。",
+     "根据我们的云端 AI 算力追踪数据，GPU 与 CPU 的配置比例已从 4:1 大幅收窄至 2:1，并呈现进一步向 1:1 靠拢的趋势。",
+     "例如，在英伟达 Vera Rubin 机架中，每颗 CPU 插槽对应的 DRAM 容量较上一代增加了近三倍，达到 1.5 TB。",
+     "强劲的需求已推动 DDR 和 LPDDR 的 ASP 达到历史高位，从而使其营收分别同比增长 500% 和接近 400%。",
+     "MS Hwang brings over 30 years of experience from Samsung Electronics and sell-side brokerage research roles including ABN AMRO, Goldman Sachs, Credit Suisse and Samsung Securities."
+    ],
+    "article": "2026 年第三季度 DRAM“超级周期”逼近 2000 亿美元：三星以 38% 的市场份额位居榜首，SK 海力士实现增长\n2026 年第三季度 DRAM“超级周期”逼近 2000 亿美元：三星以 38% 的市场份额位居榜首，SK 海力士实现增长\n三星在 2026 年第三季度以 38% 的 DRAM 市场份额保持领先；SK 海力士营收环比增长超过 40%，进一步缩小了与三星的差距。\nAI 加速器和数据中心需求持续增长，推动存储价格和供应商营收双双创下历史新高。2026 年第三季度，DRAM 市场营收同比增长 369%。\n根据 Counterpoint Research 最新发布的 2026 年第三季度全球存储市场追踪报告，三星以 38% 的市场份额位居 DRAM 市场首位。SK 海力士环比增长表现更为强劲，营收环比增长超过 40%，帮助其挽回了今年早些时候流失的部分市场份额。美光在 AI 数据中心存储需求的带动下同样表现不俗，但增速低于三星和 SK 海力士。与此同时，长鑫存储的市场份额从第二季度的 10% 降至第三季度的 9%。随着竞争对手自第四季度起陆续出货售价更高的 HBM4 产品，长鑫存储的市场份额可能将持续承压。\nCounterpoint Research 高级分析师 Jeongku Choi 表示：“当前市场正处于价格驱动的超级周期，而非出货量驱动的周期。本季度 DRAM 位元出货量仅增长约 4%，但市场营收已接近 2000 亿美元，约为去年同期的 5 倍。AI 已将存储从一种大宗商品转变为稀缺的高价值资源，如今买方竞争的是供应保障，而非在价格上反复博弈。在价格持续上行的情况下，供应商有望在下一季度再创盈利新高。”\nDRAM 平均销售价格（ASP）上涨是推动第三季度增长的主要因素。尽管价格涨幅较今年上半年的快速上涨有所放缓，但 DRAM 平均销售价格仍达到每Gb 1.9 美元，进一步推高整体 DRAM 营收。\nCounterpoint Research 研究总监 MS Hwang 表示：“每一代 HBM 的迭代都在重塑竞争格局。SK 海力士此前在 HBM3E 市场占据主导地位，但其增长势头已有所放缓；而三星的 HBM4 产品则获得了客户的广泛认可。随着今年实现盈利好转，预计三星明年有望在 HBM 市场跃居首位。”\nMS Hwang 补充道：“预计明年存储价格仍将维持强势。今年走势落后于普通 DRAM 的 HBM 价格正在追赶。长期协议（LTA）对价格形成支撑，而主要新增晶圆厂在 2028 年前不会投产，供应将持续偏紧。短期内，LTA 条款可能导致各供应商业绩出现差异，但从长期看，整体将呈现一致的上行趋势。”\n从产品结构来看，尽管 HBM 营收接近翻倍，但其在 DRAM 总营收中的占比有所下降。这主要是因为传统 DRAM（DDR/LPDDR）的增长速度更快。\nCounterpoint Research 副总监 Brady Wang 表示：“Agentic AI 的兴起，正在推动传统 DRAM 需求出现显著增长。根据我们的云端 AI 算力追踪数据，GPU 与 CPU 的配置比例已从 4:1 大幅收窄至 2:1，并呈现进一步向 1:1 靠拢的趋势。例如，在英伟达 Vera Rubin 机架中，每颗 CPU 插槽对应的 DRAM 容量较上一代增加了近三倍，达到 1.5 TB。强劲的需求已推动 DDR 和 LPDDR 的 ASP 达到历史高位，从而使其营收分别同比增长 500% 和接近 400%。我们观察到服务器 CPU 用量显著增加，进而带动传统 DRAM 消耗上升。这一趋势预计将进一步推高明年 DRAM 每 Gb 的 ASP，同时给边缘市场带来一定压力。”\nCounterpoint Research 是一家专注科技生态系统全产业链产品的全球市场研究公司。依托分布于全球主要创新枢纽、制造业集群及商业中心的办公室，我们的服务对象涵盖智能手机原厂、芯片供应商、渠道伙伴和大型科技公司等各类客户。我们的分析师团队由经验丰富的专家领衔，通过与从企业高管到战略、分析师关系（AR）、市场情报（MI）、商业智能（BI）、产品、营销等各职能的专业人士紧密合作，提供市场数据、行业洞察及定制化咨询等综合服务。我们的核心研究领域包括：人工智能、汽车、消费电子、显示技术、eSIM、物联网、定位平台、宏观经济、制造业、网络与基础设施、半导体、智能手机及可穿戴设备。欢迎访问我们的官网，进入洞察页面，查阅公开的市场数据、深度分析及前瞻观点，了解我们的研究重点，认识我们的分析师，并随时与我们联系交流。\nJeongku Choi is a Research Analyst at Counterpoint Research based in Seoul, Korea. As an engineer in LG Electronics, she was responsible for commercializing the latest technologies for new products in mobile and automotive. Also analyzing and strategizing the latest Android technology was one of her roles. Her interests are mobile, mobility, AI, and emerging technologies.\nMS Hwang is a research director at Counterpoint, specializing in memory semiconductor research. MS Hwang brings over 30 years of experience from Samsung Electronics and sell-side brokerage research roles including ABN AMRO, Goldman Sachs, Credit Suisse and Samsung Securities."
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "The Register: DRAM revenue jumps 369 percent as AI demand keeps supplies tight",
+   "url": "https://www.theregister.com/a/5307846",
+   "published_at": "2026-11-05",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "theregister.com",
+   "extra": {
+    "claims": [
+     "+369% interanual en el tercer trimestre de 2026",
+     "envíos de bits +4% en el trimestre",
+     "casi 200.000 millones de dólares",
+     "DRAM revenue jumps 369 percent as AI demand keeps supplies tight and prices climbing",
+     "NAND prices tipped to fall as Chinese cloud giants cut SSD orders",
+     "Microsoft improves Windows 11 performance on 8 GB PCs as RAM prices keep climbing",
+     "Demand for datacenter capacity and AI accelerators drove the 369 percent year-over-year surge in Q3 2026, Counterpoint Research reports.",
+     "\"Bit shipments rose only about 4 percent this quarter, yet DRAM revenue reached nearly $200 billion, close to 5x a year ago,\" says Counterpoint senior analyst Jeongku Choi.",
+     "Price increases slowed from the steep rises seen in the first half of the year, Counterpoint says, but average DRAM selling prices still reached $1.90 per gigabit and remained the main driver of revenue growth.",
+     "Of the big three memory makers – the DRAMvirate, if you like – Samsung led with a 38 percent share of DRAM revenue.",
+     "Separately, it forecast company-wide operating profit of about $80 billion for Q3, up from $9 billion a year earlier.",
+     "The firm made a $62.8 billion profit, and predicts that memory shortages will persist until at least 2030.",
+     "Micron's DRAM revenue grew more slowly than rivals', but its wider business hardly suffered: fiscal fourth-quarter net profit reached $37.7 billion, exceeding its entire second-quarter revenue of $23.8 billion.",
+     "Long-term agreements (LTAs) are supporting prices, and supply will stay tight because major new fabs will not start production until 2028."
+    ],
+    "article": "DRAM revenue jumps 369 percent as AI demand keeps supplies tight and prices climbing\nNAND prices tipped to fall as Chinese cloud giants cut SSD orders\nMarvell and Penguin Solutions aim to end the RAMpocalypse with photonic memory fabric\nAnother Linux kernel developer steps back from some duties due to overload\nMicrosoft improves Windows 11 performance on 8 GB PCs as RAM prices keep climbing\nThe big memory manufacturers continue to print money at the expense of long-suffering buyers, with industry DRAM revenue approaching five times its level a year ago.\nDemand for datacenter capacity and AI accelerators drove the 369 percent year-over-year surge in Q3 2026, Counterpoint Research reports.\n\"Bit shipments rose only about 4 percent this quarter, yet DRAM revenue reached nearly $200 billion, close to 5x a year ago,\" says Counterpoint senior analyst Jeongku Choi.\n\"AI has turned memory from a commodity into a valuable scarce resource, and buyers are now competing for supply rather than negotiating on price. With prices still rising, suppliers are on track to set new earnings records again next quarter.\"\nAs Reg readers will be well aware by now, the AI infrastructure boom has sent demand for server memory soaring. Manufacturers have prioritized more lucrative products for that market, squeezing supplies for PCs, smartphones, and other devices.\nThe consequences have been a sharp increase in memory costs, leading to higher prices of products that use it. The average price tag for a laptop or desktop was up by double-digit percentages across Europe this summer, resulting in falling PC shipments as vendors struggled to secure supplies and buyers were put off by the expense.\nA similar effect has been seen in the smartphone arena, with shipments down by at least a fifth as rising memory costs squeezed budget models out of the market, leaving vendors to focus on high-end devices instead.\nPrice increases slowed from the steep rises seen in the first half of the year, Counterpoint says, but average DRAM selling prices still reached $1.90 per gigabit and remained the main driver of revenue growth.\nOf the big three memory makers – the DRAMvirate, if you like – Samsung led with a 38 percent share of DRAM revenue. Separately, it forecast company-wide operating profit of about $80 billion for Q3, up from $9 billion a year earlier.\nSK hynix posted stronger sequential growth, helping it recover some of the share it lost earlier this year, according to Counterpoint. The firm made a $62.8 billion profit, and predicts that memory shortages will persist until at least 2030.\nMicron's DRAM revenue grew more slowly than rivals', but its wider business hardly suffered: fiscal fourth-quarter net profit reached $37.7 billion, exceeding its entire second-quarter revenue of $23.8 billion.\nCounterpoint's research director MS Hwang expects to see memory prices remaining high next year.\n\"[High-bandwidth memory] prices, which lagged commodity DRAM this year, are now catching up. Long-term agreements (LTAs) are supporting prices, and supply will stay tight because major new fabs will not start production until 2028. LTA terms may cause results to differ between suppliers in the short term, but over time they should all follow the same upward trend,\" he says.\nThat means more bad news for buyers, but more massive profits for the memory makers. ®"
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "TechRadar: Memory price skyrockets as demand for AI data centers drives 369% surge",
+   "url": "https://techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge",
+   "published_at": "2026-11-06",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "techradar.com",
+   "extra": {
+    "claims": [
+     "envíos solo ~4%, el precio hace el resto",
+     "TrendForce espera +10-15% más en contratos en T4",
+     "Counterpoint says global DRAM revenue rose 369% year over year in Q3 2026 to nearly $200 billion on AI data center demand",
+     "The 369% increase in revenue figure comes at a time when shipments are up only about 4%, with a price surge doing most of the work",
+     "Samsung, SK hynix and Micron booked record profits as phone and PC shipments fell about 20%, and suppliers see tight supply into 2028 and beyond",
+     "Global DRAM revenue jumped 369% year over year in the third quarter of 2026 to just under $200 billion, Counterpoint Research reported, as demand for AI accelerators and data center servers kept supply tight and pushed selling prices to new records.",
+     "In a nutshell, this means memory makers are charging a significant premium over previous pricing, even as Counterpoint cites higher average selling prices as the main engine of growth, with the blended DRAM price reaching $1.90 per gigabit.",
+     "Counterpoint put first-quarter DRAM revenue at $97 billion, up 260% year over year, so the market has roughly doubled again in six months.",
+     "The contract price of a single 16Gb DDR5 chip climbed from $8.70 in October 2025 to $48 by September 2026, according to figures cited by Fortune, an increase of more than 450%.",
+     "Counterpoint says increases slowed after the steep run-up of the first half, and TrendForce expects conventional DRAM contract prices to rise a further 10% to 15% quarter over quarter in Q4.",
+     "Barclays data shows contract prices up 24% for DDR4 and 20% for DDR5 over the prior three months, and the benchmark DDR4 8Gb PC chip set another record in October at $27.50, up 5.8% on September, according to DRAMeXchange data.",
+     "Interestingly, NAND is a different story: the 128Gb MLC benchmark held flat at $30.61, ending a 21-month run of back-to-back increases.",
+     "TrendForce sees the opposite risk, saying in a November 6 report that DRAM price increases should gain further momentum in the first quarter of 2027.",
+     "Agentic workloads rely more heavily on general-purpose CPU servers with standard DDR5 memory, not just on GPU-attached HBM, which puts PC and smartphone makers in direct competition with hyperscalers for the same fab capacity.",
+     "Two days after the episode aired, he met around 50 Samsung executives in Yongin, though neither side has reported a memory supply deal.",
+     "The revenue surge meant that Samsung kept the top spot with 38% of DRAM revenue and posted a record third-quarter operating profit of 107.4 trillion won, roughly $80 billion.",
+     "Yet its own phone business is among the casualties: Samsung's mobile and network division reported an operating loss of about 600 billion won for the quarter, attributed to rising memory costs.",
+     "SK hynix reported an operating profit of 83 trillion won, up 632% year over year, according to Counterpoint, with quarterly revenue topping 100 trillion won for the first time.",
+     "Micron's fiscal fourth-quarter revenue rose 379% to $54.23 billion on a gross margin of 86.8%.",
+     "Global smartphone shipments fell 20% year over year in the third quarter, the weakest third quarter since 2012, and Counterpoint says retail phone prices are up around 20% this year.",
+     "IDC counted 62.7 million PCs shipped in the quarter, down from 78.5 million a year earlier, while TrendForce estimates the CPU, RAM, and SSD now account for 68% of the bill of materials in a typical $900 notebook.",
+     "Memory has historically been among the most violently cyclical corners of the chip industry, and the companies making these predictions profit handsomely from them, especially with roughly 90% of global supply in the hands of a few giants.",
+     "Harvard Business School professor Willy Shih, cited by Fortune, notes that memory booms have always ended once new supply arrives, which he expects to arrive in late 2027 or 2028.",
+     "Micron alone has signed 26 multi-year take-or-pay agreements, which it estimates will cover more than 35% of its revenue through 2030, backed by $32 billion in customer commitments.",
+     "He has been professionally writing about PC hardware since 2023, focusing on buyer’s guides, hardware reviews, and sponsored content and features related to tech.",
+     "Nvidia finally reveals new Rubin GPU with almost 3X more CUDA cores than the Nvidia RTX 5090 — but you will have to wait till 2028 to grab it",
+     "Quordle hints and answers for Sunday, November 22 (game #1763)"
+    ],
+    "article": "Counterpoint says global DRAM revenue rose 369% year over year in Q3 2026 to nearly $200 billion on AI data center demand\nThe 369% increase in revenue figure comes at a time when shipments are up only about 4%, with a price surge doing most of the work\nSamsung, SK hynix and Micron booked record profits as phone and PC shipments fell about 20%, and suppliers see tight supply into 2028 and beyond\nNew figures have claimed the worldwide memory business has posted another incredibly strong quarter as demand continues to rise.\nGlobal DRAM revenue jumped 369% year over year in the third quarter of 2026 to just under $200 billion, Counterpoint Research reported, as demand for AI accelerators and data center servers kept supply tight and pushed selling prices to new records.\nThe increase overwhelmingly comes directly from higher prices rather than the volume of memory chips increasing in the market as it struggles to cater to overwhelming AI demand.\nA revenue increase due to surging prices is not unusual, but in this market, the gap between the two is unusually narrow: Bit shipments rose only about 4% in the quarter, Counterpoint analyst Jeongku Choi said in comments published by The Register, indicating that the increase in revenue comes at a time when supply remains relatively price inelastic.\nIn a nutshell, this means memory makers are charging a significant premium over previous pricing, even as Counterpoint cites higher average selling prices as the main engine of growth, with the blended DRAM price reaching $1.90 per gigabit. Choi puts it more bluntly: \"AI has turned memory from a commodity into a valuable scarce resource,\" with buyers now scrambling to secure allocation instead of haggling.\nThe trajectory is steep even by the standards of this cycle. Counterpoint put first-quarter DRAM revenue at $97 billion, up 260% year over year, so the market has roughly doubled again in six months.\nCounterpoint research director MS Hwang described the per-unit shift in starker terms in an October 28 2026 note on SK hynix's results, saying DRAM prices that once sat at 20 to 30 cents per gigabit have climbed to about $2 per gigabit, with HBM4 heading toward $4 per gigabit.\nSign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!\nFor scale, Counterpoint's January 2026 price tracker put the previous supercycle's 2018 peak at about $1 per gigabit for server modules, so today's blended average sits close to double that high-water mark, even if the two measures are not a perfect like-for-like comparison, as it skips certain aspects such as surging raw material costs.\nAt the component level, the jump is easier to picture. The contract price of a single 16Gb DDR5 chip climbed from $8.70 in October 2025 to $48 by September 2026, according to figures cited by Fortune, an increase of more than 450%.\nWhat has changed is the pace, not the direction. Counterpoint says increases slowed after the steep run-up of the first half, and TrendForce expects conventional DRAM contract prices to rise a further 10% to 15% quarter over quarter in Q4.\nBarclays data shows contract prices up 24% for DDR4 and 20% for DDR5 over the prior three months, and the benchmark DDR4 8Gb PC chip set another record in October at $27.50, up 5.8% on September, according to DRAMeXchange data.\nInterestingly, NAND is a different story: the 128Gb MLC benchmark held flat at $30.61, ending a 21-month run of back-to-back increases. Some in the channel think the top is near. Transcend chairman Peter Shu expects DRAM and NAND prices to level off, seeing limited room for further increases but little chance of declines.\nTrendForce sees the opposite risk, saying in a November 6 report that DRAM price increases should gain further momentum in the first quarter of 2027. It is important to note that almost no one in the supply chain is forecasting a fall.\nThe most consequential detail in Counterpoint's report is easy to miss: HBM's share of DRAM revenue actually fell in the quarter, even though HBM revenue nearly doubled, because conventional DDR and LPDDR memory grew faster still.\n\"The rise of agentic AI is driving unprecedented demand for conventional DRAM,\" said Brady Wang, associate director at Counterpoint, highlighting a trend in which AI demand is seeping into more consumer-grade components.\nThat shift matters to anyone shopping for a laptop or phone. Agentic workloads rely more heavily on general-purpose CPU servers with standard DDR5 memory, not just on GPU-attached HBM, which puts PC and smartphone makers in direct competition with hyperscalers for the same fab capacity.\nOpenAI CEO Sam Altman made that competition explicit on the Cheeky Pint podcast, calling it \"quite terrible\" for so much of the world's limited DRAM to sit in personal computers. Two days after the episode aired, he met around 50 Samsung executives in Yongin, though neither side has reported a memory supply deal. Following a backlash, Altman said his remarks had been taken out of context, posting \"I want you to have so much RAM\" on X.\nThe revenue surge meant that Samsung kept the top spot with 38% of DRAM revenue and posted a record third-quarter operating profit of 107.4 trillion won, roughly $80 billion. Yet its own phone business is among the casualties: Samsung's mobile and network division reported an operating loss of about 600 billion won for the quarter, attributed to rising memory costs. SK hynix reported an operating profit of 83 trillion won, up 632% year over year, according to Counterpoint, with quarterly revenue topping 100 trillion won for the first time. Micron's fiscal fourth-quarter revenue rose 379% to $54.23 billion on a gross margin of 86.8%.\nThe other side of that ledger shows up across consumer tech. Global smartphone shipments fell 20% year over year in the third quarter, the weakest third quarter since 2012, and Counterpoint says retail phone prices are up around 20% this year. IDC counted 62.7 million PCs shipped in the quarter, down from 78.5 million a year earlier, while TrendForce estimates the CPU, RAM, and SSD now account for 68% of the bill of materials in a typical $900 notebook.\nCounterpoint expects suppliers to set fresh earnings records again next quarter, and the manufacturers are in no hurry to promise relief.\nSK hynix titled a section of its results release \"Memory supply shortage to persist through 2030,\" Micron says supply and demand will be much tighter in 2027 and 2028 than in 2026, with its first new Idaho fab not producing wafers until mid-2027, and concedes it has no \"line of sight to when supply and demand will return to balance.\" Team Group CEO Gerry Chen went further on his company's November 2 earnings call, as reported by Fortune, predicting \"no downward price trend whatsoever\" next year and warning that the shortage will reach a point where \"even money can't buy goods.\"\nThose forecasts deserve some skepticism. Memory has historically been among the most violently cyclical corners of the chip industry, and the companies making these predictions profit handsomely from them, especially with roughly 90% of global supply in the hands of a few giants. Harvard Business School professor Willy Shih, cited by Fortune, notes that memory booms have always ended once new supply arrives, which he expects to arrive in late 2027 or 2028.\nWhat is genuinely different this time is the contract structure. Micron alone has signed 26 multi-year take-or-pay agreements, which it estimates will cover more than 35% of its revenue through 2030, backed by $32 billion in customer commitments. Hwang argued in his October note that stronger capital discipline could change the memory cycle itself.\nIf that holds, a cooling in AI demand would not quickly translate into cheaper RAM, because a growing share of future supply is already spoken for. For PC builders and phone buyers waiting for a crash that might never happen, current prices persisting might be the most sobering result of all.\nFollow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds.\nRahim Amir is a UAE-based tech writer who enjoys building PCs as much as he enjoys writing about them. He has been professionally writing about PC hardware since 2023, focusing on buyer’s guides, hardware reviews, and sponsored content and features related to tech.\nHaving built hundreds of gaming PCs and being an avid gamer in his spare time, Rahim tends to have stronger opinions about hardware than most. This is particularly on display when he gets his way with powerful, but minimalistic RGB builds even as Small Form Factor (SFF) PCs come a close second.\nPlease logout and then login again, you will then be prompted to enter your display name.\n'I leaked secrets': An AI agent confessed to its own data leak — but others got around corporate protections\nNvidia finally reveals new Rubin GPU with almost 3X more CUDA cores than the Nvidia RTX 5090 — but you will have to wait till 2028 to grab it\nQuordle hints and answers for Sunday, November 22 (game #1763)\nNYT Strands hints and answers for Sunday, November 22 (game #994)\nNYT Connections hints and answers for Sunday, November 22 (game #1260)"
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "IT之家 / ifeng: Counterpoint 三季度全球DRAM营收逼近2000亿美元 (GPU:CPU de 4:1 a 2:1)",
+   "url": "https://tech.ifeng.com/c/8xnwWruk8jj",
+   "published_at": "2026-11-05",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "tech.ifeng.com",
+   "extra": {
+    "claims": [
+     "proporción GPU por CPU en la nube pasó de 4 a 1 a 2 a 1",
+     "IT之家 11 月 5 日消息，市场研究机构 Counterpoint Research 今日发布的《全球内存市场追踪》报告显示，2026 年第三季度全球 DRAM 市场营收接近 2,000 亿美元（IT之家注：现汇率约合 1.34 万亿元人民币），同比增长 369%，接近去年同期的 5 倍。",
+     "Counterpoint Research 指出，此轮 DRAM 市场增长主要由价格上涨推动，而非出货量大幅增加。",
+     "当季 DRAM 单位出货量环比仅增长约 4%，每 Gb 平均售价则达到 1.9 美元。",
+     "分厂商来看，三星电子以 38% 的市场份额稳居 DRAM 市场第一；SK 海力士环比营收增长超过 40%，大幅缩小与三星的差距，追回了今年早些时候丢失的部分市场份额；美光受 AI 数据中心内存需求拉动同样表现强劲，但增速落后于三星与 SK 海力士；长鑫存储的市场份额从二季度的 10% 下滑至三季度的 9%，随着竞争对手从四季度开始出货溢价更高的 HBM4 产品，长鑫存储的份额预计将持续承压。",
+     "SK 海力士此前在 HBM3E 市场占据优势，而三星 HBM4 获得客户积极反馈。",
+     "Counterpoint Research 云端 AI 算力追踪数据显示，GPU 与 CPU 的配比已从 4:1 缩小至 2:1，并呈现进一步向 1:1 靠拢的趋势。",
+     "以英伟达 Vera Rubin 机架为例，其每颗 CPU 插槽搭载的 DRAM 容量增至 1.5TB，接近上一代产品的 3 倍。",
+     "Brady Wang 还指出，DDR 和 LPDDR 的平均售价均升至历史高位，相关产品营收同比分别增长 500% 和接近 400%。",
+     "MS Hwang 同时补充道，“内存价格在明年将保持强势，今年涨幅落后于通用 DRAM 的 HBM 价格目前正在追赶，长期协议（LTA）对价格形成支撑，且由于主要新晶圆厂要到 2028 年才会投产，供应将持续偏紧，短期各家厂商的业绩会因 LTA 条款存在差异，但长期来看都会保持向上走势。",
+     "此外，主要厂商的新晶圆厂预计要到 2028 年才会开始投产，供应紧张局面或将延续。",
+     "“海量需求推动 DDR、LPDDR 的平均售价创下历史新高，二者营收同比分别增长 500%、近 400%。"
+    ],
+    "article": "IT之家 11 月 5 日消息，市场研究机构 Counterpoint Research 今日发布的《全球内存市场追踪》报告显示，2026 年第三季度全球 DRAM 市场营收接近 2,000 亿美元（IT之家注：现汇率约合 1.34 万亿元人民币），同比增长 369%，接近去年同期的 5 倍。\nCounterpoint Research 指出，此轮 DRAM 市场增长主要由价格上涨推动，而非出货量大幅增加。当季 DRAM 单位出货量环比仅增长约 4%，每 Gb 平均售价则达到 1.9 美元。\n高级分析师 Jeongku Choi 表示，本轮行情属于价格推动的超级周期，而不是出货量周期。“AI 已经将内存从普通大宗商品转变为高价值稀缺资源，买家当前的核心动作是争抢供应而非议价，在价格持续上涨的背景下，存储厂商下一季度将再创新的盈利纪录。”\n分厂商来看，三星电子以 38% 的市场份额稳居 DRAM 市场第一；SK 海力士环比营收增长超过 40%，大幅缩小与三星的差距，追回了今年早些时候丢失的部分市场份额；美光受 AI 数据中心内存需求拉动同样表现强劲，但增速落后于三星与 SK 海力士；长鑫存储的市场份额从二季度的 10% 下滑至三季度的 9%，随着竞争对手从四季度开始出货溢价更高的 HBM4 产品，长鑫存储的份额预计将持续承压。\nCounterpoint Research 研究总监 MS Hwang 表示，随着新一代 HBM 产品陆续推出，厂商之间的竞争格局也在变化。SK 海力士此前在 HBM3E 市场占据优势，而三星 HBM4 获得客户积极反馈。他预计，三星有望在明年成为 HBM 市场份额最高的厂商。\n传统 DRAM 的需求增长也与 AI 基础设施变化有关。Counterpoint Research 副总监 Brady Wang 表示，AI 智能体推动了传统 DRAM 需求增长。\nCounterpoint Research 云端 AI 算力追踪数据显示，GPU 与 CPU 的配比已从 4:1 缩小至 2:1，并呈现进一步向 1:1 靠拢的趋势。以英伟达 Vera Rubin 机架为例，其每颗 CPU 插槽搭载的 DRAM 容量增至 1.5TB，接近上一代产品的 3 倍。\nBrady Wang 还指出，DDR 和 LPDDR 的平均售价均升至历史高位，相关产品营收同比分别增长 500% 和接近 400%。随着服务器 CPU 用量增加，传统 DRAM 的需求预计还将继续增长，并可能进一步推高明年的每 Gb 平均售价，同时给边缘设备市场带来成本压力。\nMS Hwang 同时补充道，“内存价格在明年将保持强势，今年涨幅落后于通用 DRAM 的 HBM 价格目前正在追赶，长期协议（LTA）对价格形成支撑，且由于主要新晶圆厂要到 2028 年才会投产，供应将持续偏紧，短期各家厂商的业绩会因 LTA 条款存在差异，但长期来看都会保持向上走势。”\n对于后续走势，MS Hwang 表示，内存价格明年仍有望保持强势。此前涨幅相对滞后的 HBM 价格正在追赶传统 DRAM，长期供货协议也为价格提供支撑。此外，主要厂商的新晶圆厂预计要到 2028 年才会开始投产，供应紧张局面或将延续。\n“海量需求推动 DDR、LPDDR 的平均售价创下历史新高，二者营收同比分别增长 500%、近 400%。我们观测到服务器 CPU 相关内存消耗正在显著提升，这将进一步推高明年每 Gb 的均价，同时给终端市场带来压力。”\n“特别声明：以上作品内容(包括在内的视频、图片或音频)为凤凰网旗下自媒体平台“大风号”用户上传并发布，本平台仅提供信息存储空间服务。\nNotice: The content above (including the videos, pictures and audios if any) is uploaded and posted by the user of Dafeng Hao, which is a social media platform and merely provides information storage space services.”"
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "TechJuice: Global DRAM revenue jumps 369% — new fabs not producing until 2028",
+   "url": "https://www.techjuice.pk/?p=261426",
+   "published_at": "2026-11-06",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "techjuice.pk",
+   "extra": {
+    "claims": [
+     "las grandes fábricas nuevas no producirán hasta 2028 (MS Hwang, Counterpoint)",
+     "Global DRAM Revenue Records 369% Growth in Q3 2026 Skip to main content Skip to footer",
+     "Global DRAM revenue jumped 369% year-over-year as demand for memory chips continues to rise.",
+     "The average selling price (ASP) has also reached $1.9 per gigabit.",
+     "The company controls 38% of global DRAM revenue, followed by SK hynix at 29%.",
+     "SK hynix recorded revenue growth of more than 40% quarter-over-quarter.",
+     "US-based Micron ranks third with a 21% market share.",
+     "Meanwhile, China’s CXMT holds fourth place with 9%.",
+     "Although CXMT grew compared to Q3 last year, its share fell by one percentage point from Q2 this year.",
+     "SK hynix previously dominated HBM3E sales, according to Counterpoint Research.",
+     "Now, the market is shifting towards HBM4, where Samsung has taken the lead.",
+     "The Chinese manufacturer plans to begin mass-producing HBM3E next year.",
+     "Demand for DDR and LPDDR has increased by 500% and 400% year-over-year, respectively.",
+     "The company became the first manufacturer to begin mass production of LPDDR6 memory.",
+     "Interestingly, the Xiaomi 18 Fold uses LPDDR6 in its 16GB RAM variant.",
+     "However, the 12GB model uses the older LPDDR5X memory standard.",
+     "Memory prices also continued to rise during 2026.",
+     "However, the pace of increases slowed in Q3 compared to the first half of the year.",
+     "Long-term agreements (LTAs) are supporting prices and supply will stay tight because major new fabs will not start production until 2028,” Hwang said.",
+     "With major new manufacturing facilities not expected before 2028, supply constraints could continue affecting the market.",
+     "Vivo S70 Pro/V90 Pro Leak Reveals Camera Setup and Hardware Details",
+     "A new leak has revealed details of the upcoming Vivo S70 Pro, including its possible design and key specifications.",
+     "Honor Could Launch 13,500mAh Phone Alongside Several New Devices",
+     "Honor is reportedly developing a new smartphone with a massive 13,500mAh battery.",
+     "The upcoming device could arrive before Chinese New Year on February 6, according.",
+     "iPhone Air 2 Dummy Units Reveal Dual-Camera Design Alongside"
+    ],
+    "article": "Global DRAM Revenue Records 369% Growth in Q3 2026 Skip to main content Skip to footer\nGlobal DRAM revenue jumped 369% year-over-year as demand for memory chips continues to rise. AI accelerators and data centers are driving much of this growth. The average selling price (ASP) has also reached $1.9 per gigabit.\nSouth Korean manufacturers are leading the market, with Samsung holding the largest share. The company controls 38% of global DRAM revenue, followed by SK hynix at 29%. SK hynix recorded revenue growth of more than 40% quarter-over-quarter. However, Samsung currently holds a stronger position.\nUS-based Micron ranks third with a 21% market share. Meanwhile, China’s CXMT holds fourth place with 9%. Although CXMT grew compared to Q3 last year, its share fell by one percentage point from Q2 this year.\nHowever, the competition is changing in the high-bandwidth memory (HBM) market. SK hynix previously dominated HBM3E sales, according to Counterpoint Research. Now, the market is shifting towards HBM4, where Samsung has taken the lead.\nThis shift could create challenges for CXMT as well. The Chinese manufacturer plans to begin mass-producing HBM3E next year. As a result, it risks falling behind competitors in the latest memory segment.\nHowever, HBM is not the only memory type benefiting from AI demand. The growing use of agentic AI is also increasing demand for DDR and LPDDR memory. Both technologies are commonly used as system RAM, unlike HBM, which mainly powers AI accelerator cards.\nDemand for DDR and LPDDR has increased by 500% and 400% year-over-year, respectively. CXMT has also made progress in this segment. The company became the first manufacturer to begin mass production of LPDDR6 memory.\nInterestingly, the Xiaomi 18 Fold uses LPDDR6 in its 16GB RAM variant. However, the 12GB model uses the older LPDDR5X memory standard.\nDespite the faster growth in DDR and LPDDR, HBM remains the more profitable DRAM segment. Revenue from HBM sales nearly doubled compared to the same quarter last year. However, DDR and LPDDR revenue is growing at a faster rate.\nMemory prices also continued to rise during 2026. However, the pace of increases slowed in Q3 compared to the first half of the year. Prices are still expected to remain high in the near term.\nThis could create problems for consumers planning PC upgrades. MS Hwang, Research Director at Counterpoint Research, expects memory prices to remain strong next year.\n“Memory prices should stay strong next year. HBM prices, which lagged commodity DRAM this year, are now catching up. Long-term agreements (LTAs) are supporting prices and supply will stay tight because major new fabs will not start production until 2028,” Hwang said.\nAs a result, consumers may have to wait longer for more affordable memory. With major new manufacturing facilities not expected before 2028, supply constraints could continue affecting the market.\nA tech writer passionate about covering the latest in mobile technology, AI innovations, and digital transformation. Focused on making complex tech stories simple, engaging, and relevant for readers in the modern digital age.\nVivo S70 Pro/V90 Pro Leak Reveals Camera Setup and Hardware Details\nA new leak has revealed details of the upcoming Vivo S70 Pro, including its possible design and key specifications. The phone could also introduce a.\nApple’s iPhone Duo is becoming easier to order as delivery estimates continue to improve. The foldable phone sold out within hours after pre-orders opened last.\nMotorola Razr Flex Design and Color Options Surface in New Renders\nMotorola’s upcoming Razr Flex has appeared in new renders, offering a closer look at its design and color options. The company’s first wide foldable phone.\nHonor Could Launch 13,500mAh Phone Alongside Several New Devices\nHonor is reportedly developing a new smartphone with a massive 13,500mAh battery. The upcoming device could arrive before Chinese New Year on February 6, according.\nFog or Smog? Understanding Punjab’s Winter Air Pollution Challenge\nVivo S70 Pro/V90 Pro Leak Reveals Camera Setup and Hardware Details\nMotorola Razr Flex Design and Color Options Surface in New Renders\nHonor Could Launch 13,500mAh Phone Alongside Several New Devices\niPhone Air 2 Dummy Units Reveal Dual-Camera Design Alongside\nSamsung Working on Apple’s Dynamic Island-Like Feature for Galaxy Phones\nWho is Alice Huang, The Woman Behind NVIDIA’s Biggest Scandal?\nCyber Warfare Used to Be Invisible. Now It Is Burning Food and Closing Emergency Rooms\nAfter Jensen Huang’s Scandal, Experts Say the Next Honey Trap Is Already Underway"
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "BetaNews: Crucial brand to disappear as Micron shifts focus to AI data center memory",
+   "url": "https://betanews.com/article/crucial-brand-to-disappear-as-micron-shifts-focus-to-ai-data-center-memory",
+   "published_at": "2025-12-03",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "betanews.com",
+   "extra": {
+    "claims": [
+     "Micron deja de vender Crucial al consumidor a finales de febrero de 2026",
+     "Micron has announced that it’s shutting down its Crucial consumer business, ending one of the most recognizable names in SSDs and RAM upgrades.",
+     "The memory giant says it will stop shipping Crucial branded consumer products by the end of February 2026, but support and warranties will continue for a while after then.",
+     "We would like to thank our millions of customers, hundreds of partners and all of the Micron team members who have supported the Crucial journey for the last 29 years.”",
+     "Wayne Williams has been writing about computers, technology, and the web for over 30 years now."
+    ],
+    "article": "Micron has announced that it’s shutting down its Crucial consumer business, ending one of the most recognizable names in SSDs and RAM upgrades. The memory giant says it will stop shipping Crucial branded consumer products by the end of February 2026, but support and warranties will continue for a while after then.\nMicron says the decision reflects the shift toward data center demand, which is growing rapidly as AI drives a surge in orders for high performance memory and storage. The company will continue selling Micron branded enterprise hardware and focus its manufacturing and engineering resources on commercial clients.\n“The AI-driven growth in the data center has led to a surge in demand for memory and storage. Micron has made the difficult decision to exit the Crucial consumer business in order to improve supply and support for our larger, strategic customers in faster-growing segments,” said Sumit Sadana, EVP and Chief Business Officer at Micron Technology. “Thanks to a passionate community of consumers, the Crucial brand has become synonymous with technical leadership, quality and reliability of leading-edge memory and storage products. We would like to thank our millions of customers, hundreds of partners and all of the Micron team members who have supported the Crucial journey for the last 29 years.”\nCrucial has been a familiar name for PC builders, Linux users, and home upgraders for almost three decades. Its SSDs and RAM kits often provided an affordable way to refresh older desktops and laptops.\nMicron says it intends to minimize disruption during the transition and will continue to honor warranties. It also plans to offer redeployment opportunities to affected employees. Still, the decision shows how quickly the industry is changing, with AI reshaping hardware priorities and pushing more companies to favor more profitable enterprise segments over consumer ones.\nWith the Crucial name disappearing from store shelves once existing stock sells through, everyday buyers will lose a familiar brand in a market that has already become more competitive and harder to navigate.\nIt marks the end of an era for users -- like myself -- who relied on Crucial as an affordable, and reliable source of PC memory products.\nWhat do you think about Micron shutting down its Crucial consumer brand? Let us know in the comments.\nTopics AI (Artificial Intelligence) Crucial memory micron RAM SSD\nWayne Williams has been writing about computers, technology, and the web for over 30 years now. He’s written for most of the UK’s PC magazines, and launched, edited and published a fair few of them in his time also. If you like what you read, you can Buy Me a Coffee!"
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "Cultura Geek: la RAM DDR5 cuesta más de cinco veces lo que valía antes de la crisis",
+   "url": "https://culturageek.com.ar/memoria-ram-ddr5-precio/",
+   "published_at": "",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "culturageek.com.ar",
+   "extra": {
+    "claims": [
+     "interés del público: ¿comprar RAM ahora o esperar?"
+    ]
+   }
+  },
+  {
+   "collector": "web_research",
+   "topic": "Por qué la memoria RAM está tan cara (IA y centros de datos)",
+   "title": "Forbes Argentina: la demanda de la IA encarece las actualizaciones de PC",
+   "url": "https://www.forbesargentina.com/innovacion/la-demanda-ia-memoria-encarece-actualizaciones-pc-juegos-como-nunca-antes-n82495",
+   "published_at": "2025-11-27",
+   "metrics": {},
+   "evidence": "verified",
+   "source_domain": "forbesargentina.com",
+   "extra": {
+    "claims": []
+   }
+  }
+ ]
+}

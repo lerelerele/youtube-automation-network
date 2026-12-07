@@ -1,0 +1,50 @@
+[
+  {
+    "voice": "La presión de precios en la memoria RAM es evidente en los últimos meses. A partir de octubre de 2025, el precio de un solo chip de 16Gb DDR5 se elevó de 8.70 a 48 dólares en septiembre de 2026, según Fortune.",
+    "on_screen": "Presión de precios",
+    "chapter": "Presión de precios",
+    "visual": {
+      "type": "stat",
+      "big": "48$",
+      "small": "Precio DDR5",
+      "emoji": "💰",
+      "query": "precio ram"
+    }
+  },
+  {
+    "voice": "Esta escalada no parece tener fin en el corto plazo. La empresa TrendForce prevé un aumento adicional de entre 10% y 15% en los precios de DRAM en el cuarto trimestre.",
+    "on_screen": "Aumento previsto",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "10%-15%",
+      "small": "Más en Q4",
+      "emoji": "📈",
+      "query": "tendencias ram"
+    }
+  },
+  {
+    "voice": "Este aumento en el precio de la RAM DDR5 no es solo una fluctuación temporal. Se trata de una presión sostenida en el mercado debido a la escasez global de chips.",
+    "on_screen": "Presión global",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "Escasez",
+      "small": "Chips globales",
+      "emoji": "短缺全球芯片",
+      "query": "escasez chips"
+    }
+  },
+  {
+    "voice": "La demanda en el sector de los centros de datos y la computación en la nube está impulsando este aumento, ya que estos sectores requieren cantidades masivas de memoria RAM para operar eficientemente.",
+    "on_screen": "Demanda creciente",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "Creciente",
+      "small": "Demanda centros",
+      "emoji": "💻",
+      "query": "demanda ram"
+    }
+  }
+]

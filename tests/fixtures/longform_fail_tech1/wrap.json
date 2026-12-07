@@ -1,0 +1,45 @@
+{
+  "hooks": [
+    "La demanda de IA dispara precios de RAM: +369% en un año",
+    "Samsung lidera con 38% del mercado global de DRAM",
+    "El precio promedio de DRAM alcanza $1.90 por gigabit",
+    "Escasez de suministro empuja los precios a nuevos máximos",
+    "NAND se mantiene estable, mientras DRAM sigue en alza"
+  ],
+  "cta": "Entérate de cómo la tecnología está cambiando",
+  "titles": [
+    "Por qué la RAM está tan cara en 2026",
+    "Impacto de la IA en precios de RAM",
+    "Ciclicidad del mercado de memoria RAM"
+  ],
+  "thumbnail_text": "RAM cara",
+  "description": "Descubre cómo la creciente demanda de IA está disparando los precios de la memoria RAM a niveles récord, afectando a fabricantes y consumidores. Fuente: TechRadar.",
+  "tags": [
+    "memoria RAM",
+    "IA",
+    "precios",
+    "Samsung",
+    "SK hynix",
+    "Micron",
+    "DRAM",
+    "NAND"
+  ],
+  "hashtags": [
+    "#AI",
+    "#RAM",
+    "#Tecnologia"
+  ],
+  "claims": [
+    {
+      "text": "global DRAM revenue rose 369% year over year in Q3 2026",
+      "source_url": "https://techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge"
+    },
+    {
+      "text": "El precio promedio de DRAM llegó a 1.90 dólares por gigabit",
+      "source_url": "https://techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge"
+    }
+  ],
+  "hook_emoji": "💰",
+  "music_mood": "electronic",
+  "loop_line": ""
+}

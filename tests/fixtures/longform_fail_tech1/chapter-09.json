@@ -1,0 +1,47 @@
+[
+  {
+    "voice": "El impacto en el mercado de smartphones es significativo. El tercer trimestre de 2023 marcó una caída del 20% en las ventas globales de teléfonos inteligentes, la más baja desde 2012.",
+    "on_screen": "Desplome de ventas",
+    "chapter": "Impacto en el mercado de smartphones",
+    "visual": {
+      "type": "stat",
+      "big": "20%",
+      "small": "caída en ventas",
+      "emoji": "📉",
+      "query": "smartphone sales drop"
+    }
+  },
+  {
+    "voice": "Esta disminución se debe en gran medida a los costos elevados de la memoria RAM, lo que ha llevado a los fabricantes a aumentar los precios alrededor del 20% este año.",
+    "on_screen": "Precios al alza",
+    "visual": {
+      "type": "statement",
+      "big": "20%",
+      "small": "aumento en precios",
+      "emoji": "💰",
+      "query": "smartphone prices"
+    }
+  },
+  {
+    "voice": "Samsung, uno de los mayores fabricantes, reportó pérdidas operativas de aproximadamente 600 mil millones de wones debido a estos costos crecientes.",
+    "on_screen": "Samsung en números rojos",
+    "visual": {
+      "type": "stat",
+      "big": "600 mil millones",
+      "small": "wones pérdidas",
+      "emoji": "🪙",
+      "query": "samsung losses"
+    }
+  },
+  {
+    "voice": "Estos desafíos financieros han obligado a la industria a buscar soluciones innovadoras, como la integración de tecnologías de ahorro de energía y la optimización de software para reducir la dependencia de la memoria RAM.",
+    "on_screen": "Nuevas soluciones",
+    "visual": {
+      "type": "statement",
+      "big": "soluciones",
+      "small": "tecnológicas",
+      "emoji": "💡",
+      "query": "innovation solutions"
+    }
+  }
+]

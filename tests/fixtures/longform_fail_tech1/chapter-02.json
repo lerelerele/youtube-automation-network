@@ -1,0 +1,38 @@
+[
+  {
+    "voice": "El mercado de la memoria RAM está dominado por unos pocos gigantes. La compañía Samsung lidera con una participación del 38% del mercado global de DRAM, seguida por SK hynix con el 29%.",
+    "on_screen": "Samsung 38%",
+    "chapter": "Los gigantes del mercado",
+    "visual": {
+      "type": "stat",
+      "big": "38%",
+      "small": "Samsung",
+      "emoji": "📈",
+      "query": "market share"
+    }
+  },
+  {
+    "voice": "La empresa Micron ocupa el tercer lugar con el 21% del mercado, mientras que CXMT de China es cuarta con solo el 9%. Estos números muestran una clara concentración del mercado en manos de unos pocos actores.",
+    "on_screen": "Micron 21%",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "21%",
+      "small": "Micron",
+      "emoji": "📊",
+      "query": "market share"
+    }
+  },
+  {
+    "voice": "SK hynix destaca por su crecimiento, con un aumento en sus ingresos de más del 40% en un trimestre. Este rendimiento sobresaliente refuerza su posición en el mercado.",
+    "on_screen": "SK hynix 40%",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "40%",
+      "small": "crecimiento",
+      "emoji": "🚀",
+      "query": "revenue growth"
+    }
+  }
+]

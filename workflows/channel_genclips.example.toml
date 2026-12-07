@@ -1,0 +1,26 @@
+# Añadir a channels/<canal>/channel.toml
+[genclips]
+enabled = false                 # true cuando --check y --demo salgan bien
+url = "http://127.0.0.1:8188"
+still_workflow = "workflows/still_flux_schnell.json"
+video_workflow = "workflows/i2v_wan22_5b.json"
+max_clips = 3                   # planos IA por Short; el resto, motor visual normal
+clip_seconds = 5.0
+width = 704
+height = 1280
+steps_still = 4
+steps_video = 20
+style = "cinematic, natural light, shallow depth of field, high detail"
+timeout_per_clip = 900
+total_budget = 2700
+min_vram_gb = 15.0
+commercial = true               # bloquea modelos sin licencia comercial
+ollama_models_to_unload = []    # p. ej. ["qwen2.5:14b"]: se sacan de la GPU antes de generar
+llm_prompts = true              # Ollama traduce cada frase a un prompt visual en inglés; si falla, se usa la búsqueda de stock
+credit = "planos generados con IA"  # aparece en la descripción, junto a los créditos de imágenes
+
+[genclips.models]               # fichero -> licencia (compruébalas en Hugging Face antes de monetizar)
+"flux1-schnell-fp8.safetensors" = "apache-2.0"
+"wan2.2_ti2v_5B_fp16.safetensors" = "apache-2.0"
+"umt5_xxl_fp8_e4m3fn_scaled.safetensors" = "apache-2.0"
+"wan2.2_vae.safetensors" = "apache-2.0"

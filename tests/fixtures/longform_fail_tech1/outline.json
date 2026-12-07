@@ -1,0 +1,92 @@
+{
+  "chapters": [
+    {
+      "title": "La demanda de IA impulsa los precios",
+      "facts": [
+        "Global DRAM revenue jumped 369% year over year in the third quarter of 2026 to just under $200 billion, Counterpoint Research reported, as demand for AI accelerators and data center servers kept supply tight and pushed selling prices to new records.",
+        "In a nutshell, this means memory makers are charging a significant premium over previous pricing, even as Counterpoint cites higher average selling prices as the main engine of growth, with the blended DRAM price reaching $1.90 per gigabit."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Los gigantes del mercado",
+      "facts": [
+        "The company controls 38% of global DRAM revenue, followed by SK hynix at 29%. US-based Micron ranks third with a 21% market share. Meanwhile, China’s CXMT holds fourth place with 9%.",
+        "SK hynix recorded revenue growth of more than 40% quarter-over-quarter."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "La nueva generación de memoria",
+      "facts": [
+        "The market is shifting towards HBM4, where Samsung has taken the lead.",
+        "The Chinese manufacturer plans to begin mass-producing HBM3E next year."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Impacto en el precio de la NAND",
+      "facts": [
+        "Interestingly, NAND is a different story: the 128Gb MLC benchmark held flat at $30.61, ending a 21-month run of back-to-back increases.",
+        "NAND prices tipped to fall as Chinese cloud giants cut SSD orders."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Presión de precios",
+      "facts": [
+        "The contract price of a single 16Gb DDR5 chip climbed from $8.70 in October 2025 to $48 by September 2026, according to figures cited by Fortune, an increase of more than 450%.",
+        "TrendForce expects conventional DRAM contract prices to rise a further 10% to 15% quarter over quarter in Q4."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Impacto en la fabricación de chips",
+      "facts": [
+        "Agentic workloads rely more heavily on general-purpose CPU servers with standard DDR5 memory, not just on GPU-attached HBM, which puts PC and smartphone makers in direct competition with hyperscalers for the same fab capacity.",
+        "Long-term agreements (LTAs) are supporting prices and supply will stay tight because major new fabs will not start production until 2028."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Samsung lidera el mercado",
+      "facts": [
+        "The revenue surge meant that Samsung kept the top spot with 38% of DRAM revenue and posted a record third-quarter operating profit of 107.4 trillion won, roughly $80 billion.",
+        "SK hynix reported an operating profit of 83 trillion won, up 632% year over year, according to Counterpoint, with quarterly revenue topping 100 trillion won for the first time."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Micron y sus acuerdos",
+      "facts": [
+        "Micron's fiscal fourth-quarter revenue rose 379% to $54.23 billion on a gross margin of 86.8%.",
+        "Micron alone has signed 26 multi-year take-or-pay agreements, which it estimates will cover more than 35% of its revenue through 2030, backed by $32 billion in customer commitments."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Impacto en el mercado de smartphones",
+      "facts": [
+        "Global smartphone shipments fell 20% year over year in the third quarter, the weakest third quarter since 2012, and Counterpoint says retail phone prices are up around 20% this year.",
+        "Samsung's mobile and network division reported an operating loss of about 600 billion won for the quarter, attributed to rising memory costs."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "Ciclicidad del mercado de la memoria",
+      "facts": [
+        "Memory has historically been among the most violently cyclical corners of the chip industry, and the companies making these predictions profit handsomely from them, especially with roughly 90% of global supply in the hands of a few giants.",
+        "Harvard Business School professor Willy Shih, cited by Fortune, notes that memory booms have always ended once new supply arrives, which he expects to arrive in late 2027 or 2028."
+      ],
+      "aim_seconds": 50
+    },
+    {
+      "title": "El futuro de la memoria",
+      "facts": [
+        "As demand for AI accelerators and data center servers keeps supply tight and pushes selling prices to new records, the market is expected to continue seeing significant price increases.",
+        "Global DRAM revenue has roughly doubled in six months, with the market set to continue growing as new supply is delayed until 2028."
+      ],
+      "aim_seconds": 50
+    }
+  ]
+}

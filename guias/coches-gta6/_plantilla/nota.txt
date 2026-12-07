@@ -1,0 +1,6 @@
+serie: Coches de GTA VI
+coche: (nombre del coche en el juego, p. ej. Pegassi Zentorno)
+real: (coche real en el que se basa; si no lo sabes, borra esta línea)
+donde: (sitio exacto: zona, calle o referencia, y cuándo aparece)
+consejo: (opcional: truco para conseguirlo o conservarlo)
+encuadre: completo

@@ -1,0 +1,14 @@
+# Core (CPU-only, all free). Python 3.12 recommended on Windows.
+numpy>=1.26
+Pillow>=10.0
+fonttools>=4.50
+num2words>=0.5.13         # numbers -> words for natural pronunciation
+espeakng-loader>=0.2      # test/fallback voice, no download
+kokoro-onnx>=0.4          # stock voices on CPU (model files via download_models.ps1)
+soundfile>=0.12
+yt-dlp>=2025.1.1          # competitor research (public listings only)
+google-api-python-client>=2.130
+google-auth-oauthlib>=1.2
+pytest>=8
+# Optional:
+# The owner-voice engine (chatterbox-tts) lives in a separate venv: scripts/windows/setup_tts_gpu.ps1

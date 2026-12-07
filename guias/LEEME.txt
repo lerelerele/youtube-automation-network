@@ -1,0 +1,15 @@
+SERIE GUIADA CON TUS CLIPS (06-12-2026)
+
+1. Copia la carpeta coches-gta6/_plantilla a, por ejemplo, coches-gta6/01-zentorno
+2. Graba en la consola 3-6 clips cortos (5-15 s): llegar al sitio, el coche, un plano bonito.
+   Ponlos en la carpeta en el orden en que quieres que salgan (clip1.mp4, clip2.mp4...).
+   Sin música del juego ni de la radio sonando fuerte: el audio de los clips no se usa, pero mejor limpio.
+3. Rellena nota.txt (solo hechos que hayas comprobado en el juego).
+4. Ejecuta:
+       python -m yan guia -c games-es guias/coches-gta6/01-zentorno
+   El Short queda para revisar. Si te gusta, súbelo a la cola con:
+       python -m yan guia -c games-es guias/coches-gta6/01-zentorno --subir
+   (no se vuelve a hacer: solo se encola)
+
+El número de episodio lo pone la fábrica (la misma carpeta conserva su número).
+La foto del coche real sale de Wikimedia Commons con su crédito en la descripción.

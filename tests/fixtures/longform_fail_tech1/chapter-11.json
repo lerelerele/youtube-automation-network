@@ -1,0 +1,50 @@
+[
+  {
+    "voice": "El futuro de la memoria es incierto pero prometedor. La demanda de aceleradores de IA y servidores de centros de datos está empujando los precios de la RAM a niveles récord.",
+    "on_screen": "Incógnita futura",
+    "chapter": "El futuro de la memoria",
+    "visual": {
+      "type": "statement",
+      "big": "Incertidumbre",
+      "small": "Demanda creciente",
+      "emoji": "🔄",
+      "query": "futuro memoria ram"
+    }
+  },
+  {
+    "voice": "La industria de la memoria DRAM ha experimentado un crecimiento espectacular en los últimos seis meses, con ingresos que se han duplicado.",
+    "on_screen": "Crecimiento DRAM",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "Duplicado",
+      "small": "Ingresos DRAM",
+      "emoji": "💰",
+      "query": "crecimiento dram ingresos"
+    }
+  },
+  {
+    "voice": "Sin embargo, esta expansión se espera que se ralentice hasta 2028, cuando la nueva oferta de memoria llegue al mercado.",
+    "on_screen": "Ralentización 2028",
+    "chapter": "",
+    "visual": {
+      "type": "statement",
+      "big": "Ralentización",
+      "small": "2028",
+      "emoji": "⏳",
+      "query": "nuevo suministro memoria"
+    }
+  },
+  {
+    "voice": "El mercado de la memoria sigue creciendo, pero los precios seguirán aumentando mientras la oferta se mantenga limitada.",
+    "on_screen": "Más subidas",
+    "chapter": "",
+    "visual": {
+      "type": "statement",
+      "big": "Subidas",
+      "small": "Precios",
+      "emoji": "📉",
+      "query": "precios memoria ram"
+    }
+  }
+]

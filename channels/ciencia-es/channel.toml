@@ -1,0 +1,192 @@
+# Ciencia y espacio en español. Creado el 19-11-2026 a partir de games-es (misma voz, montaje, planos IA y cierre).
+
+[channel]
+name = "Ciencia en 50 segundos"
+language = "es"
+niche = "ciencia, espacio y salud explicados con datos"
+audience = "curiosos de 18-45 en España y Latinoamérica que quieren entender los descubrimientos del día"
+
+[voice]
+engines = ["elevenlabs", "owner_voice", "kokoro", "espeak"]   # primera disponible. owner_voice = TU voz entrenada (training/voice)
+elevenlabs_voice = "Álvaro Sereno - Warm, Deep"
+elevenlabs_voice_id = "Fm7BveXW2pOo1gtPxYfM"      # voz por defecto (Voice Library). Cámbiala por la tuya si quieres
+elevenlabs_library_owner = "3fed23e2fdc485f8243cc280612c66712fc499fd2ae3db3f3250306c165b1bb5"   # la fábrica la añade sola a tu cuenta de ElevenLabs
+elevenlabs_model = "eleven_v4"
+elevenlabs_max_chars_per_day = 30000       # tope diario, todos los canales juntos (~60 Shorts de ~450 caracteres); 0 = sin tope. Subido de 15000 el 18-11
+reference_wav = "../../voices/owner/reference.wav"   # shared by every channel; made by `yan voice-prep`
+require_owner_voice = false
+exaggeration = 0.5
+cfg_weight = 0.5
+kokoro_voice = "em_alex"
+speed = 1.05
+
+[voice.verify]                      # every line is transcribed with Whisper; bad takes are regenerated
+enabled = true
+threshold = 0.86                    # minimum match between what was said and the script
+max_attempts = 3
+
+[voice.lexicon]                     # channel-specific pronunciations: written = "spoken" (global ones: assets/lexicon/)
+# "Xataka" = "shataka"
+
+[style]
+tone = "directo, cercano, tuteo, frases cortas, con datos; riguroso: sin exagerar lo que dice el estudio"
+banned_words = ["increíble", "brutal", "no te lo vas a creer", "suscríbete"]
+font_bold = "assets/fonts/Poppins-Bold.ttf"
+font_name = "Poppins"
+bg_top = "#020B1A"
+bg_bottom = "#0B3A5C"
+accent = "#5EEAD4"
+accent2 = "#FFB703"
+subtitle_color = "#FFFFFF"
+caption_scale = 1.0
+channel_badge = "CIENCIA 50s"
+cta_big = "¿Y TÚ?"
+backgrounds = ["local", "pexels_video", "pixabay_video", "comfyui", "pexels", "pixabay"]
+music_mood = "calm"
+music_volume = 0.2
+sfx_volume = 0.55
+caps_uppercase = true
+
+[character]
+enabled = true
+color = "#FFB703"                   # robot ámbar
+
+[format]
+kind = "short"
+loop_line = false                   # sin frase final que repite el gancho (18-11, se hacía repetitivo)
+min_seconds = 30
+max_seconds = 58
+
+[research]
+collectors = ["news", "google_trends", "youtube_api", "competitors", "evergreen", "outliers"]
+keywords = ["ciencia", "científico", "científicos", "científica", "investigadores", "estudio científico", "según un estudio", "descubrimiento", "descubren", "espacio", "nasa", "agencia espacial", "spacex", "astronomía", "astronautas", "astronauta", "planeta", "planetas", "exoplaneta", "marte", "luna", "sistema solar", "galaxia", "agujero negro", "telescopio", "james webb", "cometa", "asteroide", "meteorito", "universo", "cosmos", "física", "química", "biología", "genética", "adn", "evolución", "dinosaurio", "dinosaurios", "fósil", "fósiles", "neurociencia", "cerebro", "medicina", "salud", "vacuna", "cáncer", "virus", "bacteria", "clima", "cambio climático", "calentamiento", "océano", "volcán", "terremoto", "matemáticas", "cuántica", "nature", "science"]   # niche gate (animales/naturaleza y arqueología pasaron a naturaleza-es e historia-es el 19-11)
+exclude_keywords = ["horóscopo", "astrología", "lotería", "fútbol", "psoe", "partido popular", "vox", "junts", "erc", "bildu", "pnv", "pedro sánchez", "feijóo", "feijoo", "abascal", "yolanda díaz", "ayuso", "puigdemont", "iván redondo", "ivan redondo", "moncloa", "congreso de los diputados", "elecciones generales", "campaña electoral", "encuesta electoral", "sondeo electoral", "elecciones", "candidato", "candidata", "votantes", "oposición", "diputado", "diputada", "senador", "senadora"]
+seed_topics = ["descubrimiento del telescopio James Webb", "nuevo exoplaneta habitable", "récord de temperatura global"]
+geo = "ES"
+competitors = []
+[research.news]
+# verified 2026-11-19: muyinteresante, xataka ciencia, el país ciencia, europa press ciencia, abc ciencia, 20minutos ciencia, la vanguardia ciencia
+# descartados el 19-11: agenciasinc (404), national geographic (403), hipertextual ciencia (404), el mundo (sin novedades desde julio), eldiario (sin fechas)
+feeds = [
+    "https://www.muyinteresante.com/feed",
+    "https://www.xataka.com/tag/ciencia/rss2.xml",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+    "https://www.europapress.es/rss/rss.aspx?ch=00285",
+    "https://www.abc.es/rss/2.0/ciencia/",
+    "https://www.20minutos.es/rss/ciencia/",
+    "https://www.lavanguardia.com/rss/ciencia.xml",
+]
+max_age_days = 3
+[research.youtube]
+region = "ES"
+category = "28"                     # Science & Technology
+max_searches_per_run = 2
+
+[strategy]
+monetization_tier = "medium"        # estimación
+min_opportunity_score = 55
+evergreen_share = 0.6            # 06-12 (dueño): inclinar hacia evergreen (antes 0.4).  30-11: vuelve con juez de nicho (yan/research/evergreen.py). Apagado unas horas por temas de otras carpetas
+evergreen_min_score = 45
+max_ungrounded_names = 3
+cadence_per_day = 1
+
+[seo]
+disclosure_in_description = false   # the AI-voice notice goes in the .txt as a reminder to tick YouTube's 'altered or synthetic content' box
+images_label = "Imágenes:"
+sources_label = "Fuentes:"
+source_label = "Fuente:"
+disclosure_owner_voice = "Narración con voz sintética clonada de la voz del autor; gráficos generados."
+disclosure_stock_voice = "Narración con voz sintética y gráficos generados."
+# pie de afiliado Álvaro: description_footer_<engine>; owner_voice (v5/v6) usa la misma línea que ElevenLabs
+description_footer_elevenlabs = "¿Te gusta la voz del vídeo? Es «Álvaro Sereno» de ElevenLabs. Pruébala aquí: https://try.elevenlabs.io/youtube-automation-network"
+description_footer_owner_voice = ""
+
+[publish]
+enabled = true                      # per-channel switch (the global one in settings.toml must also be true)
+allow_public = false                # public/unlisted needs your explicit authorisation
+default_privacy = "private"
+channel_id = ""                    # se rellena solo: python -m yan youtube-login -c ciencia-es
+category_id = "28"
+made_for_kids = false
+contains_synthetic_media = true     # YouTube 'altered or synthetic content' disclosure
+
+[genclips]
+enabled = true                  # --check y --demo OK el 17-11 (~270 s por plano)
+url = "http://127.0.0.1:8188"
+still_workflow = "workflows/still_flux_schnell.json"
+video_workflow = "workflows/i2v_wan22_5b.json"
+max_clips = 3                   # planos IA por Short; el resto, motor visual normal
+clip_seconds = 5.0
+width = 704
+height = 1280
+steps_still = 4
+steps_video = 20
+style = "cinematic, scientific documentary look, natural light, high detail, realistic, original designs only"
+timeout_per_clip = 900
+total_budget = 2700
+min_vram_gb = 15.0
+commercial = true               # bloquea modelos sin licencia comercial
+ollama_models_to_unload = []    # p. ej. ["qwen2.5:14b"]: se sacan de la GPU antes de generar
+llm_prompts = true              # Ollama traduce cada frase a un prompt visual en inglés; si falla, se usa la búsqueda de stock
+credit = "planos generados con IA"  # aparece en la descripción, junto a los créditos de imágenes
+
+[genclips.models]               # fichero -> licencia (compruébalas en Hugging Face antes de monetizar)
+"flux1-schnell-fp8.safetensors" = "apache-2.0"
+"wan2.2_ti2v_5B_fp16.safetensors" = "apache-2.0"
+"umt5_xxl_fp8_e4m3fn_scaled.safetensors" = "apache-2.0"
+"wan2.2_vae.safetensors" = "apache-2.0"
+
+[teaser]                        # 24-11 (dueño): vídeos largos ACTIVADOS. Si el tema da (3 webs y datos), largo 16:9 + Short de ~20 s que lo enlaza; si no, el Short de siempre
+enabled = true                  # false = solo Shorts, como antes
+long_topics = "evergreen"      # 02-12 (dueño): largos solo de temas que no caducan; las noticias van a Short
+long_require_8min = true       # el largo dura de 8 min para arriba o no se hace (pasa a Short)
+long_target_max_seconds = 720  # objetivo 8-12 min
+long_max_per_day = 0           # 04-12 (dueño): sin tope por canal; un largo más si hay material, aunque ya haya uno hoy. Sigue el tope global [factory] long_max_per_day_total
+evergreen_min_sources = 1      # tema evergreen: basta 1 fuente (Wikipedia) ...
+evergreen_min_facts = 30       # ... si da al menos 30 datos y el guion llega a 8 min
+
+[freeimages]                    # 24-11 (dueño): foto libre de la persona, nave, coche, lugar... que nombra cada frase (Wikimedia Commons)
+enabled = true
+long_only = true                # solo vídeos largos hasta probarlo en Shorts
+per_scene = 2                   # fotos por escena (largos)
+max_uses = 2                    # veces que se repite una foto en un vídeo
+vision_model = "minicpm-v:latest"   # mira cada foto: ¿se ve de verdad?, ¿es buena?
+
+[ownart]                        # 24-11: lo que no tiene foto libre lleva imagen PROPIA; en los largos, animada
+enabled = true
+long_only = true
+images = true
+covers = false
+style = "photorealistic scientific documentary, cinematic, dramatic light, high detail"
+max_images = 60
+budget = 900
+animate = true                  # ~50 s por animación (960x544)
+animate_budget = 2700
+
+[outro]                         # frases de cierre, después de la pregunta final (18-11)
+# say = lo que dice la voz; big = texto grande de la tarjeta (sin emoji: la fuente no los dibuja)
+always = []                     # 03-12 (dueño, YouTube Studio): fuera «la fuente está en la descripción» (avisa de que acaba el Short). Las fuentes siguen en la descripción y el comentario fijado
+extra_chance = 0               # 03-12: sin cierres extra («me gusta», «suscríbete») tras la pregunta; el CTA de serie lo pone yan/content/closing.py solo si hay serie real
+extras = []
+
+[outro_long]                    # 03-12: los vídeos LARGOS conservan su cierre de siempre (la descripción sí se abre en 16:9); teaser.long_channel() lo usa como [outro]
+always = [
+    { say = "Para más detalles, la información completa la tienes en su fuente, en la descripción del vídeo.", big = "FUENTE" },
+]
+extra_chance = 0
+extras = []
+
+[factory]
+weight = 3                          # 3 vídeos de ciencia por cada vuelta (tech-es y games-es: 1 cada uno)
+
+[research.evergreen]                # temas atemporales con datos (Wikipedia, gratis). Ver yan/research/evergreen.py
+queries = ["física", "experimento científico", "descubrimiento científico", "química", "astronomía", "teoría científica", "genética", "neurociencia"]
+per_run = 10                        # 06-12: más temas evergreen por búsqueda (antes 6)
+min_words = 1500
+
+[research.outliers]                 # vídeos de canales pequeños con muchas más vistas que suscriptores (yt-dlp, gratis)
+queries = ["física", "experimento científico", "descubrimiento científico", "química", "astronomía", "teoría científica", "genética", "neurociencia"]
+max_subs = 100000
+min_views = 5000
+min_multiple = 3.0
+cache_hours = 24

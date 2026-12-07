@@ -1,0 +1,83 @@
+# Copy to settings.toml (git-ignored) and edit. Global settings shared by every channel.
+
+[paths]
+data = "data"                       # SQLite db, research reports, runs/<channel>/<video_id>/
+
+[llm]
+provider = "ollama"                 # ollama | command | file
+base_url = "http://127.0.0.1:11434"
+model = "qwen2.5:14b-instruct"      # any local model that follows JSON well; 7-8B works, 12-14B is better
+temperature = 0.7
+num_ctx = 8192
+# provider = "command"              # uses a CLI you already pay for; NOT 0 € if billed per token
+# command = "claude -p"
+
+[tts]
+tts_python = ""                     # python.exe of the GPU TTS venv for chatterbox (empty = same python)
+qwen_python = ""                    # python.exe of the Qwen3-TTS venv (scripts/windows/setup_qwen_tts.ps1); optional
+owner_voice_python = ""             # python.exe of the fine-tuned Qwen3-TTS venv (.venv-voicetrain); optional
+owner_voice_model = "models/voice/owner-v6-06b-lr5e-6/checkpoint-epoch-0"
+owner_voice_speaker = "owner"
+kokoro_dir = "models/kokoro"
+
+[render]
+crf = 21
+preset = "veryfast"
+
+[research]
+last30days_dir = "vendor/last30days-skill"   # git clone https://github.com/mvanhorn/last30days-skill
+scrapecreators_max_credits_per_run = 0       # >0 enables a PAID source; 0 keeps it off
+
+[publish]
+enabled = false                     # master switch. Nothing is uploaded until you set this to true.
+secrets_dir = ""                    # e.g. "secrets/youtube": one OAuth login shared by channels that upload to the same YouTube channel
+
+[visuals]
+# Background photos are optional. Free keys go in environment variables PEXELS_API_KEY / PIXABAY_API_KEY.
+comfyui_url = "http://127.0.0.1:8188"
+comfyui_workflow = ""               # API-format workflow JSON with "%PROMPT%", "%SEED%", "%WIDTH%", "%HEIGHT%"
+comfyui_style = "cinematic photo, dramatic light, high detail, no text, no logos"
+
+[export]
+dir = "listos"                      # finished videos, named after their topic. Relative to the project or absolute ("D:/YouTube/listos")
+by_channel = true                   # one subfolder per channel
+sidecar = true                      # <topic>.txt with title, description and tags next to each video
+
+[factory]                           # python -m yan factory  (continuous production; see yan/factory.py)
+channels = ["tech-es"]              # used when -c is not given
+research_every_minutes = 45
+idle_minutes = 15                   # sleep when there is nothing new to make
+max_per_day = 0                     # per channel; 0 = no limit
+topic_max_age_days = 4
+min_facts = 3                       # a topic with fewer facts in its sources is not turned into a video
+max_pages_per_topic = 4             # article pages read to complete the evidence
+max_attempts = 2
+keep_awake = true                   # Windows: the PC does not go to sleep while the factory runs
+[factory.localize]                  # after each video, the same script adapted for other channels
+# tech-es = ["tech-en", "tech-pt"]
+
+[notify]                            # e-mail per finished video. Credentials ONLY in environment variables:
+email = true                        #   setx YAN_SMTP_USER "tu@gmail.com" ; setx YAN_SMTP_PASSWORD "app password"
+smtp_host = "smtp.gmail.com"        #   optional: setx YAN_NOTIFY_TO "otra@direccion"
+smtp_port = 465
+attach_video = true
+max_attach_mb = 20
+
+[feedback]                          # learns from your folders and from YouTube views (yan/analytics/feedback.py)
+youtube_channel = ""                # "@yourchannel": public views with YAN_YT_API_KEY (no OAuth), every 6 h
+reject_folders = ["Publicidad o política"]   # folders in listos/<canal>/ that mean "not this topic"
+[analytics]                         # YouTube Analytics sync/report y peso opcional en selección/hooks (yan/analytics/)
+enabled = false                     # desactivado por defecto hasta tener muestra pública suficiente
+topic_weight = 0.0                  # puntos máx. (+/-) al score de temas (ej. 8.0 al activarlo)
+hook_weight = 0.0                   # puntos máx. (+/-) al score de hooks (ej. 8.0 al activarlo)
+min_samples = 10                    # vídeos públicos mínimos en el canal antes de ajustar
+min_formula_samples = 5             # vídeos mínimos por fórmula/tipo antes de sacar conclusiones o ajustar
+min_age_days = 2                    # ignora vídeos recién subidos (<2 días)
+max_sync_calls_per_run = 300        # tope de llamadas Analytics API por ejecución diaria
+
+[tiktok]                            # draft (inbox) on TikTok; never auto-publishes. Keys ONLY in env (setx).
+enabled = false                     # factory/pipeline hook is OFF until you turn it on
+secrets_dir = "secrets/tiktok"      # token.json, like YouTube; do not put client_key/secret here
+redirect_uri = "http://127.0.0.1:8787/callback/"
+min_duration_s = 30                 # vertical Shorts, 30–58 s only
+max_duration_s = 58

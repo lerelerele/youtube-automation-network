@@ -1,0 +1,47 @@
+[
+  {
+    "voice": "La nueva generación de memoria RAM, conocida como HBM4, está cambiando la industria. Samsung ha tomado la delantera en este campo, posicionándose como líder tecnológico.",
+    "on_screen": "HBM4",
+    "visual": {
+      "type": "stat",
+      "big": "Samsung",
+      "small": "Líder en HBM4",
+      "emoji": "领导",
+      "query": "Samsung HBM4 leadership"
+    },
+    "chapter": "La nueva generación de memoria"
+  },
+  {
+    "voice": "En contraste, un fabricante chino planea comenzar la producción masiva de HBM3E el próximo año, lo que podría incrementar la oferta en el mercado.",
+    "on_screen": "HBM3E",
+    "visual": {
+      "type": "statement",
+      "big": "Chino",
+      "small": "Producirá HBM3E",
+      "emoji": "生产线",
+      "query": "Chinese HBM3E production"
+    }
+  },
+  {
+    "voice": "Este desarrollo podría influir en los precios y la disponibilidad de la memoria RAM en el mercado, potencialmente reduciendo el costo para los consumidores.",
+    "on_screen": "Precios",
+    "visual": {
+      "type": "compare",
+      "big": "Precios",
+      "small": "Bajos para consumidores",
+      "emoji": "钱包",
+      "query": "consumer RAM prices"
+    }
+  },
+  {
+    "voice": "Además, la tecnología HBM4 promete una mayor capacidad y velocidad para aplicaciones avanzadas como la computación en la nube y la inteligencia artificial.",
+    "on_screen": "Aplicaciones",
+    "visual": {
+      "type": "statement",
+      "big": "Aplicaciones",
+      "small": "Avanzadas",
+      "emoji": "云端",
+      "query": "advanced RAM applications"
+    }
+  }
+]

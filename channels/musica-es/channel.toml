@@ -1,0 +1,184 @@
+# Noticias musicales en español para el canal del dueño (el canal del artista). Creado el 06-12-2026 a partir de games-es.
+# el dueño: «estaría bien poner noticias musicales en shorts y que cuando termine el short sugiera una de mis canciones».
+# Sube al canal del artista (NO al canal) con su propio inicio de sesión: python -m yan youtube-login -c musica-es
+
+[channel]
+name = "el dueño · noticias de música"
+language = "es"
+niche = "noticias de música: lanzamientos, giras, conciertos, festivales, récords y listas, premios y la industria musical"
+audience = "oyentes de 16-40 en España y Latinoamérica que siguen artistas, lanzamientos y festivales"
+
+[voice]
+engines = ["elevenlabs", "owner_voice", "kokoro", "espeak"]   # primera disponible. owner_voice = TU voz entrenada (training/voice)
+elevenlabs_voice = "Álvaro Sereno - Warm, Deep"
+elevenlabs_voice_id = "Fm7BveXW2pOo1gtPxYfM"      # voz por defecto (Voice Library). Cámbiala por la tuya si quieres
+elevenlabs_library_owner = "3fed23e2fdc485f8243cc280612c66712fc499fd2ae3db3f3250306c165b1bb5"   # la fábrica la añade sola a tu cuenta de ElevenLabs
+elevenlabs_model = "eleven_v4"
+elevenlabs_max_chars_per_day = 30000
+reference_wav = "../../voices/owner/reference.wav"
+require_owner_voice = false
+exaggeration = 0.5
+cfg_weight = 0.5
+kokoro_voice = "em_alex"
+speed = 1.05
+
+[voice.verify]
+enabled = true
+threshold = 0.86
+max_attempts = 3
+
+[voice.lexicon]
+
+[style]
+tone = "directo, cercano, tuteo, frases cortas, con datos (fechas, cifras, ciudades); sin cotilleo ni clickbait vacío; nunca opines mal de otros artistas"
+banned_words = ["increíble", "brutal", "no te lo vas a creer", "suscríbete"]
+font_bold = "assets/fonts/Poppins-Bold.ttf"
+font_name = "Poppins"
+bg_top = "#0A0A12"
+bg_bottom = "#2B0F3A"
+accent = "#FFD23F"
+accent2 = "#FF2E63"
+subtitle_color = "#FFFFFF"
+caption_scale = 1.0
+channel_badge = "el dueño MÚSICA"
+cta_big = "¿Y TÚ?"
+backgrounds = ["local", "pexels_video", "pixabay_video", "comfyui", "pexels", "pixabay"]
+music_mood = "upbeat"
+music_volume = 0.2
+sfx_volume = 0.45
+caps_uppercase = true
+
+[character]
+enabled = false                     # sin el robot: es tu canal de artista
+
+[format]
+kind = "short"
+loop_line = false
+min_seconds = 30
+max_seconds = 58
+# script_max_seconds = 50          # solo hace falta si vuelve la frase hablada de la canción (spoken = true)
+
+[research]
+collectors = ["news", "google_trends", "youtube_api", "competitors", "evergreen", "outliers"]
+keywords = ["música", "musica", "canción", "cancion", "canciones", "single", "sencillo", "disco", "álbum", "album", "ep", "gira", "tour", "concierto", "conciertos", "festival", "festivales", "entradas", "cartel", "artista", "cantante", "banda", "grupo", "rapero", "dj", "productor", "spotify", "apple music", "youtube music", "streaming", "reproducciones", "lista", "listas", "billboard", "número 1", "numero 1", "grammy", "grammys", "latin grammy", "premios", "eurovisión", "eurovision", "benidorm fest", "videoclip", "colaboración", "colaboracion", "reguetón", "reggaeton", "pop", "rock", "rap", "trap", "flamenco", "indie", "electrónica", "electronica", "música electrónica", "vinilo", "discográfica", "discografica", "royalties", "derechos de autor", "sgae", "inteligencia artificial", "suno", "music", "song", "album", "tour", "concert", "festival", "chart"]   # niche gate
+exclude_keywords = ["psoe", "partido popular", "vox", "junts", "erc", "bildu", "pnv", "pedro sánchez", "feijóo", "feijoo", "abascal", "yolanda díaz", "ayuso", "puigdemont", "moncloa", "congreso de los diputados", "elecciones generales", "campaña electoral", "elecciones", "candidato", "candidata", "votantes", "diputado", "diputada", "senador", "senadora", "black friday", "cyber monday", "oferta", "ofertas", "chollo", "chollos", "descuento", "descuentos", "cupón", "cupon", "muere", "muerte", "fallece", "fallecido", "fallecida", "funeral", "esquela", "suicidio", "agresión sexual", "violación", "abuso", "demanda por abuso", "detenido", "detenida", "condenado", "condenada", "infidelidad", "ruptura", "embarazada", "divorcio"]   # política, compras, sucesos y prensa rosa fuera (tu nombre de artista va en cada vídeo)
+seed_topics = ["canciones más escuchadas en Spotify este año", "festivales de música 2027 en España", "giras anunciadas 2027"]
+geo = "ES"
+competitors = []
+[research.news]
+# verificados el 06-12-2026 (responden con noticias de los últimos 3 días): los40, jenesaispop, mondosonoro, 20minutos música,
+# binaural, muzikalia, efeeme, billboard y rolling stone (en inglés: el guion sale en español). Descartados: indiespot (403),
+# abc música (403), el país música (403), cadena100 (404), lahiguera (404), europapress (sin entradas recientes)
+feeds = [
+    "https://los40.com/arc/outboundfeeds/rss/?outputType=xml",
+    "https://jenesaispop.com/feed/",
+    "https://www.mondosonoro.com/feed/",
+    "https://www.20minutos.es/rss/musica/",
+    "https://www.binaural.es/feed/",
+    "https://www.muzikalia.com/feed/",
+    "https://www.efeeme.com/feed/",
+    "https://www.billboard.com/feed/",
+    "https://www.rollingstone.com/music/feed/",
+]
+max_age_days = 3
+[research.youtube]
+region = "ES"
+category = "10"                     # Music
+max_searches_per_run = 2
+
+[strategy]
+monetization_tier = "medium"
+min_opportunity_score = 55
+evergreen_share = 0.25              # sobre todo noticias (lo que pediste); 1 de cada 4, curiosidades de música que no caducan
+evergreen_min_score = 45
+max_ungrounded_names = 3
+cadence_per_day = 1
+focus_keywords = ["bad bunny", "rosalía", "rosalia", "karol g", "shakira", "taylor swift", "quevedo", "aitana", "bizarrap", "rels b", "bruno mars", "lola índigo", "myke towers", "feid", "peso pluma", "the weeknd", "billie eilish", "dua lipa", "coldplay", "eurovisión", "eurovision", "benidorm fest", "grammy", "grammys", "spotify"]   # artistas y citas con más búsquedas: se eligen primero
+
+[sequels]                           # segundas partes de los Shorts de este canal que despunten (yan/research/sequels.py)
+enabled = true
+min_views = 300
+ratio = 5
+max_age_days = 45
+fresh_days = 14
+per_run = 2
+score = 92
+max_parts = 3
+
+[promo]                             # sugerir TUS canciones en la descripción (yan/content/promo.py)
+enabled = false
+spoken = false
+songs = []                          # [{ title = "Mi canción", id = "ID_DE_YOUTUBE", weight = 1 }]
+
+[seo]
+disclosure_in_description = false
+images_label = "Imágenes:"
+sources_label = "Fuentes:"
+source_label = "Fuente:"
+disclosure_owner_voice = "Narración con voz sintética clonada de la voz del autor; gráficos generados."
+disclosure_stock_voice = "Narración con voz sintética y gráficos generados."
+
+[publish]
+enabled = true                      # sin token propio (secrets/youtube-musica-es/token.json) no sube nada: solo avisa y deja el vídeo en listos/
+allow_public = false
+default_privacy = "private"
+channel_id = ""                    # se rellena solo: python -m yan youtube-login -c musica-es
+category_id = "10"                  # Música
+made_for_kids = false
+contains_synthetic_media = true
+
+[genclips]
+enabled = true
+url = "http://127.0.0.1:8188"
+still_workflow = "workflows/still_flux_schnell.json"
+video_workflow = "workflows/i2v_wan22_5b.json"
+max_clips = 3
+clip_seconds = 5.0
+width = 704
+height = 1280
+steps_still = 4
+steps_video = 20
+style = "cinematic concert atmosphere, stage lights, crowd silhouettes, vinyl and studio details, shallow depth of field, high detail, original designs only, no real people, no logos"
+timeout_per_clip = 900
+total_budget = 2700
+min_vram_gb = 15.0
+commercial = true
+ollama_models_to_unload = []
+llm_prompts = true
+credit = "planos generados con IA"
+
+[genclips.models]
+"flux1-schnell-fp8.safetensors" = "apache-2.0"
+"wan2.2_ti2v_5B_fp16.safetensors" = "apache-2.0"
+"umt5_xxl_fp8_e4m3fn_scaled.safetensors" = "apache-2.0"
+"wan2.2_vae.safetensors" = "apache-2.0"
+
+[teaser]
+enabled = false                     # solo Shorts en este canal
+
+[freeimages]
+enabled = true
+long_only = true
+per_scene = 2
+max_uses = 2
+vision_model = "minicpm-v:latest"
+
+[outro]
+always = []
+extra_chance = 0
+extras = []
+
+[research.evergreen]
+queries = ["historia de la música", "álbum musical", "canción", "festival de música", "género musical"]
+per_run = 6
+min_words = 1500
+
+[research.outliers]
+queries = ["noticias de música", "curiosidades de música", "historia de una canción", "datos de música"]
+max_subs = 100000
+min_views = 5000
+min_multiple = 3.0
+cache_hours = 24
+
+[factory]
+weight = 2                          # 06-12 (el dueño): 2 Shorts por vuelta de la fábrica (los demás canales, 1); tu canal es el que está más cerca de 1.000

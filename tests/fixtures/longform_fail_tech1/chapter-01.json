@@ -1,0 +1,36 @@
+[
+  {
+    "voice": "La demanda de IA impulsa los precios de la memoria RAM a niveles récord. En el tercer trimestre de 2026, el ingreso global de DRAM subió un impresionante 369% en comparación con el año anterior, alcanzando casi 200 mil millones de dólares, según Counterpoint Research.",
+    "on_screen": "Alza en ingresos",
+    "chapter": "La demanda de IA impulsa los precios",
+    "visual": {
+      "type": "stat",
+      "big": "369%",
+      "small": "aumento en ingresos",
+      "emoji": "📈",
+      "query": "memory demand"
+    }
+  },
+  {
+    "voice": "Este crecimiento dramático se debe principalmente a un aumento en los precios promedio de venta, ya que los fabricantes de memoria están cobrando un significativo margen adicional por encima del precio anterior. En promedio, el precio de la memoria DRAM llegó a 1.90 dólares por gigabit.",
+    "on_screen": "Precios récord",
+    "visual": {
+      "type": "statement",
+      "big": "1.90 USD",
+      "small": "por gigabit",
+      "emoji": "💰",
+      "query": "memory pricing"
+    }
+  },
+  {
+    "voice": "La escasez de suministro también contribuye a este fenómeno, ya que la creciente demanda de aceleradores de IA y servidores de centros de datos está empujando los precios a nuevos máximos.",
+    "on_screen": "Escasez de suministro",
+    "visual": {
+      "type": "statement",
+      "big": "Nuevos máximos",
+      "small": "precios de memoria",
+      "emoji": "🔒",
+      "query": "supply shortage"
+    }
+  }
+]

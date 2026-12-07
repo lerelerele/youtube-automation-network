@@ -1,0 +1,102 @@
+# tech-pt: generated from tech-es. Copy this folder to create a new channel; nothing in the engine is channel-specific.
+
+[channel]
+name = "Tecnologia em 50 segundos"
+language = "pt"
+niche = "tecnologia de consumo e IA explicadas com dados"
+audience = "adultos 18-45 no Brasil e em Portugal que compram e usam tecnologia"
+
+[voice]
+engines = ["elevenlabs", "owner_voice", "kokoro", "espeak"]   # primera disponible. owner_voice = TU voz entrenada (training/voice)
+elevenlabs_voice = "Álvaro Sereno - Warm, Deep"
+elevenlabs_voice_id = "Fm7BveXW2pOo1gtPxYfM"      # voz por defecto (Voice Library). Cámbiala por la tuya si quieres
+elevenlabs_library_owner = "3fed23e2fdc485f8243cc280612c66712fc499fd2ae3db3f3250306c165b1bb5"   # la fábrica la añade sola a tu cuenta de ElevenLabs
+elevenlabs_model = "eleven_v4"
+elevenlabs_max_chars_per_day = 15000       # hard cap per day, all channels together (~20 Shorts); 0 = no cap
+reference_wav = "../../voices/owner/reference.wav"   # shared by every channel; made by `yan voice-prep`
+require_owner_voice = false
+exaggeration = 0.5
+cfg_weight = 0.5
+kokoro_voice = "pm_alex"
+speed = 1.05
+
+[voice.verify]                      # every line is transcribed with Whisper; bad takes are regenerated
+enabled = true
+threshold = 0.86                    # minimum match between what was said and the script
+max_attempts = 3
+
+[voice.lexicon]                     # channel-specific pronunciations: written = "spoken" (global ones: assets/lexicon/)
+# "Xataka" = "shataka"
+
+[style]
+tone = "direto, próximo, frases curtas, sem exagero"
+banned_words = ["incrível", "insano", "se inscreva"]
+font_bold = "assets/fonts/Poppins-Bold.ttf"
+font_name = "Poppins"
+bg_top = "#0B1026"
+bg_bottom = "#22307A"
+accent = "#FFD60A"
+accent2 = "#4CC9F0"
+subtitle_color = "#FFFFFF"
+caption_scale = 1.0                 # caption size multiplier
+channel_badge = "TEC 50s"
+cta_big = "E VOCÊ?"
+backgrounds = ["local", "pexels_video", "pixabay_video", "comfyui", "pexels", "pixabay"]   # first available wins per scene; none = animated gradients
+music_mood = "tech"                 # tech | upbeat | tension | calm (the script can override it per video)
+music_volume = 0.2
+sfx_volume = 0.55                   # 0 = no sound effects
+caps_uppercase = true
+
+[character]
+enabled = true                      # on-screen character with lip-sync
+# color = "#4CC9F0"                 # body colour of the built-in robot (default: style.accent2)
+# pack = "character"                # use your own PNG frames instead: channels/<slug>/character/idle.png, talk_1.png ...
+
+[format]
+kind = "short"
+min_seconds = 30
+max_seconds = 58
+
+[research]
+collectors = ["news", "google_trends", "youtube_api", "competitors", "last30days"]   # tried in this order; one failing does not stop the others
+keywords = ["tecnologia", "ia", "inteligência artificial", "chatgpt", "openai", "gemini", "nvidia", "amd", "intel", "apple", "iphone", "samsung", "galaxy", "xiaomi", "google", "android", "ios", "windows", "microsoft", "celular", "smartphone", "notebook", "computador", "pc", "gpu", "cpu", "processador", "chip", "chips", "semicondutor", "ram", "memória", "ssd", "placa de vídeo", "console", "playstation", "xbox", "nintendo", "videogame", "jogo", "jogos", "app", "aplicativo", "software", "internet", "5g", "wifi", "segurança digital", "hacker", "robô", "tesla", "carro elétrico", "bateria", "streaming", "whatsapp", "meta", "tiktok", "youtube", "starlink", "bitcoin"]   # niche gate: a topic must match at least one
+seed_topics = ["preço memória RAM", "IA celulares", "preço placa de vídeo"]
+geo = "BR"
+competitors = []                    # YouTube handles in the niche, e.g. ["xataka", "topesdegama"]
+[research.news]                     # niche news with facts: the source that feeds continuous production
+# NOT verified from the author's environment; a dead feed is reported in the research log and skipped
+feeds = [
+    "https://tecnoblog.net/feed/",
+    "https://olhardigital.com.br/feed/",
+    "https://canaltech.com.br/rss/",
+]
+max_age_days = 3
+[research.last30days]
+days = 30
+search = ["reddit", "hackernews", "github"]
+[research.youtube]
+region = "BR"
+category = "28"                     # Science & Technology
+max_searches_per_run = 2            # search.list costs 100 units each
+
+[strategy]
+monetization_tier = "high"          # tech is a higher-RPM niche (estimate, replace with real data)
+min_opportunity_score = 55
+max_ungrounded_names = 3            # names spoken that appear in no source; more than this rejects the script (-1 = off)
+cadence_per_day = 1
+
+[seo]
+disclosure_in_description = false   # the AI-voice notice goes in the .txt as a reminder to tick YouTube's 'altered or synthetic content' box
+images_label = "Imagens:"
+sources_label = "Fontes:"
+disclosure_owner_voice = "Narração com voz sintética clonada da voz do autor; gráficos gerados."
+disclosure_stock_voice = "Narração com voz sintética; gráficos gerados."
+
+[publish]
+enabled = false                     # per-channel switch (the global one in settings.toml must also be true)
+allow_public = false                # public/unlisted needs your explicit authorisation
+default_privacy = "private"
+channel_id = ""                    # se rellena solo: python -m yan youtube-login -c tech-pt
+category_id = "28"
+made_for_kids = false
+contains_synthetic_media = true     # YouTube 'altered or synthetic content' disclosure

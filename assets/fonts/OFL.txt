@@ -1,0 +1,5 @@
+Poppins — Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+Licensed under the SIL Open Font License, Version 1.1 — https://openfontlicense.org
+
+Noto Sans CJK SC Bold — Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name Source.
+Licensed under the SIL Open Font License, Version 1.1. Extracted unmodified from NotoSansCJK-Bold.ttc.

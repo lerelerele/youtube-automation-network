@@ -1,0 +1,116 @@
+{
+ "hooks": [
+  "为什么你下一条内存会贵这么多，明明产量几乎没有减少？",
+  "内存厂商的营收比一年前多了369%，这笔账最后由你来付。",
+  "芯片出货只多了4%，营收却翻了将近五倍，这是怎么回事？",
+  "如果你打算给电脑加内存，付钱之前先看完这条。",
+  "AI 先拿走的不是你的工作，而是你电脑里的内存。"
+ ],
+ "beats": [
+  {
+   "voice": "Counterpoint 数据：2026年第三季度，全球内存营收同比增长369%。",
+   "on_screen": "DRAM 营收",
+   "visual": {
+    "type": "stat",
+    "big": "+369%",
+    "small": "一年之内 · 2026年第三季度",
+    "query": "memory chips"
+   }
+  },
+  {
+   "voice": "出货量却只多了4%。不是产得更多，是卖得更贵。",
+   "on_screen": "同样的芯片，更贵",
+   "visual": {
+    "type": "compare",
+    "big": "+4%",
+    "small": "本季度芯片出货量",
+    "query": "semiconductor factory"
+   }
+  },
+  {
+   "voice": "原因是 AI 数据中心在抢购内存，出价比你高。",
+   "on_screen": "谁在买内存",
+   "visual": {
+    "type": "statement",
+    "big": "AI",
+    "small": "数据中心出价更高",
+    "query": "data center servers"
+   }
+  },
+  {
+   "voice": "AI 智能体还要更多处理器：以前四块 GPU 配一个 CPU，现在两块就配一个。",
+   "on_screen": "更多 CPU，更多内存",
+   "visual": {
+    "type": "compare",
+    "big": "4:1 → 2:1",
+    "small": "云端每个 CPU 对应的 GPU",
+    "query": "computer processor"
+   }
+  },
+  {
+   "voice": "美光在2026年2月停止向消费者销售 Crucial。",
+   "on_screen": "告别 Crucial",
+   "visual": {
+    "type": "statement",
+    "big": "Crucial",
+    "small": "2026年起退出零售",
+    "query": "computer memory module"
+   }
+  },
+  {
+   "voice": "别指望很快降价：新工厂要到2028年才投产。",
+   "on_screen": "什么时候降价？",
+   "visual": {
+    "type": "stat",
+    "big": "2028",
+    "small": "新工厂投产",
+    "query": "chip fabrication plant"
+   }
+  }
+ ],
+ "cta": "你会现在升级，还是再等等？",
+ "loop_line": "因为你下一台电脑的内存，已经不由你决定。",
+ "titles": [
+  "内存一年涨了369%：到底是谁在买？",
+  "为什么2026年内存这么贵",
+  "AI 正在吃掉你电脑的内存"
+ ],
+ "thumbnail_text": "谁来买单？",
+ "description": "内存变贵不是因为产量减少，而是因为人工智能出价更高。数据来自 Counterpoint Research 2026年第三季度报告。",
+ "tags": [
+  "内存价格",
+  "DRAM 2026",
+  "AI 内存",
+  "DDR5 价格",
+  "美光 Crucial",
+  "数据中心",
+  "电脑升级"
+ ],
+ "hashtags": [
+  "#shorts",
+  "#内存",
+  "#科技"
+ ],
+ "claims": [
+  {
+   "text": "2026年第三季度 DRAM 营收增长369%",
+   "source_url": "https://www.theregister.com/a/5307846"
+  },
+  {
+   "text": "出货量增长4%",
+   "source_url": "https://www.theregister.com/a/5307846"
+  },
+  {
+   "text": "每个 CPU 对应的 GPU 从4比1变为2比1",
+   "source_url": "https://tech.ifeng.com/c/8xnwWruk8jj"
+  },
+  {
+   "text": "美光2026年2月停止向消费者销售 Crucial",
+   "source_url": "https://betanews.com/article/crucial-brand-to-disappear-as-micron-shifts-focus-to-ai-data-center-memory"
+  },
+  {
+   "text": "新工厂到2028年才投产",
+   "source_url": "https://www.techjuice.pk/?p=261426"
+  }
+ ]
+}

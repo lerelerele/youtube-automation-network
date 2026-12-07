@@ -1,0 +1,97 @@
+# Entornos virtuales (no versionar; ~15 GB en disco)
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Copias de seguridad locales (conservar en disco, no en git)
+backups/
+
+# Datos de ejecución: bases, runs, logs, alertas, datasets de voz
+# Las plantillas reproducibles viven en settings.example.toml y workflows/*.example.toml
+data/
+
+# Vídeos terminados y sidecars
+listos/
+
+# Modelos de voz y TTS
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg
+
+# Secretos y credenciales (nunca versionar)
+settings.toml
+secrets/
+channels/*/secrets/
+client_secret*.json
+token*.json
+credentials*.json
+*.pickle
+.env
+.env.*
+
+# Salidas de audio/vídeo de evaluación y referencias de voz.
+# Los .wav de assets/ (sfx, pin) SÍ se versionan; no se ignora *.wav en global.
+docs/voz-*/
+docs/debate-elevenlabs/
+voices/*/*.wav
+voices/*/candidates/
+channels/*/voice/*.wav
+*.mp4
+
+# Vendor pesado (clon de last30days-skill, incluye su .git)
+vendor/last30days-skill/
+vendor/last30days-skill
+
+# B-roll descargado; se conserva el README
+assets/broll/*
+!assets/broll/README.md
+
+# Investigación generada por canal (no es plantilla)
+channels/*/research/
+
+# Entrenamiento: logs y metadatos del clon anidado
+training/voice/logs/
+training/voice/Qwen3-TTS/.git/
+training/**/*.log
+training/**/*.err
+training/**/__pycache__/
+
+# Caches, terminales y paquetes de actualización
+terminals/
+.cache/
+*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Borradores locales de otros trabajos
+scratch-dup/
+scratch*/
+training/voice/Qwen3-TTS/
+
+web/
+# Musica propia de DDM para fondo (04-12-2026): ~350 MB, se queda en disco; el manifiesto si se versiona
+assets/music/ddm/*.wav
+assets/music/ddm/*.mp3
+assets/music/ddm/*.flac
+# Archivo de la biblioteca anterior (con letra), 05-12-2026: audios en disco, no en git
+assets/music/archivo-con-letra-*/*.wav
+assets/music/archivo-con-letra-*/*.mp3
+assets/music/archivo-con-letra-*/*.flac
+
+# marca de la copia pública
+.yan-publico

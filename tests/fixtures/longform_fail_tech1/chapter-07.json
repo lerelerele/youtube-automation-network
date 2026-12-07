@@ -1,0 +1,50 @@
+[
+  {
+    "voice": "Samsung lideró el mercado de DRAM en el tercer trimestre, generando un récord de ganancias operativas de 107.4 billones de wones, lo que equivale a aproximadamente 80 mil millones de dólares.",
+    "on_screen": "Samsung: 38% DRAM",
+    "chapter": "Samsung lidera el mercado",
+    "visual": {
+      "type": "stat",
+      "big": "107.4",
+      "small": "billones de wones",
+      "emoji": "💰",
+      "query": "Samsung DRAM revenue"
+    }
+  },
+  {
+    "voice": "La competencia sigue siendo feroz, ya que SK hynix también registró un aumento significativo en sus ganancias operativas, llegando a 83 billones de wones, un incremento del 632% en comparación con el año anterior.",
+    "on_screen": "SK hynix: 83 billones",
+    "chapter": "",
+    "visual": {
+      "type": "stat",
+      "big": "83",
+      "small": "billones de wones",
+      "emoji": "📈",
+      "query": "SK hynix profits"
+    }
+  },
+  {
+    "voice": "Estos récords de ganancias demuestran la importancia de la memoria RAM en el mercado tecnológico, ya que ambos gigantes de la industria están aprovechando la alta demanda para maximizar sus beneficios.",
+    "on_screen": "Altos beneficios",
+    "chapter": "",
+    "visual": {
+      "type": "statement",
+      "big": "Beneficios",
+      "small": "Altos en DRAM",
+      "emoji": "📊",
+      "query": "DRAM market trends"
+    }
+  },
+  {
+    "voice": "A pesar de la intensa competencia y los precios elevados, Samsung ha mantenido su posición dominante, lo que refuerza su posición como líder en la fabricación de DRAM.",
+    "on_screen": "Samsung: líder",
+    "chapter": "",
+    "visual": {
+      "type": "statement",
+      "big": "Líder",
+      "small": "Samsung",
+      "emoji": "🥇",
+      "query": "DRAM market share"
+    }
+  }
+]

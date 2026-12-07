@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
+<channel><title>Daily Search Trends</title>
+<item><title>precio ram</title><ht:approx_traffic>2000+</ht:approx_traffic>
+<pubDate>Sat, 14 Nov 2026 08:00:00 -0800</pubDate>
+<ht:news_item><ht:news_item_title>La RAM sigue subiendo</ht:news_item_title><ht:news_item_url>https://example.com/ram</ht:news_item_url><ht:news_item_source>Example</ht:news_item_source></ht:news_item>
+</item>
+<item><title>eclipse</title><ht:approx_traffic>50,000+</ht:approx_traffic><pubDate>Sat, 14 Nov 2026 09:00:00 -0800</pubDate></item>
+</channel></rss>
